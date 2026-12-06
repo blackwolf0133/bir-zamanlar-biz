@@ -1,0 +1,58 @@
+{
+ "id": "007",
+ "title": "Bakkala gönderilmek",
+ "mevsim": "yaz",
+ "seed": 1607,
+ "baslik": [
+  "\"Üstü senin\" dediğinde",
+  "dünyalar bizim olurdu..."
+ ],
+ "caption": "Bakkaldan para üstüyle ne alırdın? Sakız mı, gazoz mu? 🍬\n\nBu anıyı yaşayan birine gönder 🤍",
+ "hashtags": [
+  "#nostalji",
+  "#bakkal",
+  "#çocukluk",
+  "#mahalle",
+  "#birzamanlarbiz"
+ ],
+ "characters": {
+  "ADAM": "a tired man in his mid thirties with short messy dark brown hair, light stubble and a dark green hoodie",
+  "COCUK": "a cheerful six-year-old boy with short black hair wearing a green t-shirt with a small rocket print, brown shorts and sandals",
+  "ANNE": "a warm smiling mother in her thirties with dark hair in a loose bun, wearing a floral house dress",
+  "BAKKAL": "a friendly bald grocer in his fifties with a gray mustache and a gray shop coat"
+ },
+ "scenes": [
+  {
+   "donem": "s",
+   "prompt": "{ADAM} stands at a self-checkout machine in a big modern supermarket, bright cold lights, he looks at a bubble gum pack in his hand with a nostalgic smile."
+  },
+  {
+   "donem": "s",
+   "prompt": "Close-up of a small pack of colorful bubble gum and a few coins in the palm of {ADAM}."
+  },
+  {
+   "donem": "g",
+   "prompt": "In a 1990s Turkish apartment doorway, {ANNE} hands a folded banknote and a small paper list to {COCUK} and says something with a smile, sunny afternoon."
+  },
+  {
+   "donem": "g",
+   "prompt": "{COCUK} walks proudly down a sunny 1990s neighborhood street toward a small corner grocery shop with crates of fruit outside, holding the money tightly."
+  },
+  {
+   "donem": "g",
+   "prompt": "Inside a small 1990s neighborhood grocery store full of shelves, jars of candy and bread loaves, {BAKKAL} hands bread and a bottle of milk over the wooden counter to {COCUK}, smiling and winking."
+  },
+  {
+   "donem": "g",
+   "prompt": "Close-up of {COCUK} looking at a glass jar full of colorful candies and bubble gums on the counter, holding a few coins, big excited eyes."
+  },
+  {
+   "donem": "g",
+   "prompt": "{COCUK} walks home happily on the sunny street, chewing bubble gum and blowing a big pink bubble, carrying a bag with bread and milk."
+  },
+  {
+   "donem": "s",
+   "prompt": "{ADAM} walks out of the modern supermarket at night, blowing a small pink bubble gum bubble, smiling to himself."
+  }
+ ]
+}

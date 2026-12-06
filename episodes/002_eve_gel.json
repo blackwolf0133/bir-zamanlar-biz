@@ -1,0 +1,58 @@
+{
+ "id": "002",
+ "title": "Annem pencereden seslenirdi",
+ "mevsim": "yaz",
+ "seed": 5102,
+ "baslik": [
+  "Annem pencereden",
+  "\"Eve gel!\" diye seslenirdi..."
+ ],
+ "caption": "Akşam ezanı okununca oyun biterdi. Senin annen de pencereden seslenir miydi? 🏠\n\nBu anıyı yaşayan birine gönder 🤍",
+ "hashtags": [
+  "#nostalji",
+  "#mahalle",
+  "#çocukluk",
+  "#90lar",
+  "#birzamanlarbiz"
+ ],
+ "characters": {
+  "ADAM": "a tired man in his mid thirties with short messy dark brown hair, light stubble and a dark green hoodie",
+  "COCUK": "a cheerful six-year-old boy with short black hair wearing a faded yellow t-shirt, blue shorts and scuffed sneakers",
+  "ANNE": "a warm smiling mother in her thirties with dark hair in a loose bun, wearing a floral house dress and an apron",
+  "BABA": "a kind father in his late thirties with a thick black mustache and short black hair, wearing a light short-sleeved shirt"
+ },
+ "scenes": [
+  {
+   "donem": "s",
+   "prompt": "Dusk in a modern city street, {ADAM} walks home alone carrying a laptop bag, he stops and looks at an empty quiet side street with parked cars, orange street lamps, nostalgic sad look."
+  },
+  {
+   "donem": "s",
+   "prompt": "Close-up of {ADAM} looking up at the lit window of an old apartment building at dusk, soft orange light, thoughtful eyes."
+  },
+  {
+   "donem": "g",
+   "prompt": "A 1990s Turkish neighborhood street at golden sunset, low old apartment buildings with balconies and laundry lines, {COCUK} and three other kids play football on the street, two stones as goal posts, joyful running, warm orange sky."
+  },
+  {
+   "donem": "g",
+   "prompt": "{COCUK} kicks a worn leather football with a big happy laugh, dust flying, golden sunset light, old neighborhood street with a small grocery shop in the background."
+  },
+  {
+   "donem": "g",
+   "prompt": "{ANNE} leans out of the open window of a second floor apartment with flower pots, waving her hand and calling, golden evening light, laundry line beside the window."
+  },
+  {
+   "donem": "g",
+   "prompt": "{COCUK} runs happily up the old staircase of a 1990s apartment building, sweaty hair, holding the worn football under his arm, warm light from the landing window."
+  },
+  {
+   "donem": "g",
+   "prompt": "A 1990s Turkish family dinner on a round low table in a cozy living room, {BABA}, {ANNE} and {COCUK} eating together, bowls of lentil soup, bread, a salad plate, warm lamp light, the old bulky tube television in the corner."
+  },
+  {
+   "donem": "s",
+   "prompt": "Night, {ADAM} sits alone at a small modern kitchen table eating instant noodles from a cup, his phone face down, a quiet small smile, city lights outside the window."
+  }
+ ]
+}

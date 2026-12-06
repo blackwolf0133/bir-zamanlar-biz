@@ -1,0 +1,58 @@
+{
+ "id": "006",
+ "title": "Kar tatili",
+ "mevsim": "kis",
+ "seed": 9506,
+ "baslik": [
+  "Radyoda",
+  "\"Okullar tatil\" dediklerinde..."
+ ],
+ "caption": "Kar tatili haberini duyduğun o sabahı hatırlıyor musun? ☃️\n\nBu anıyı yaşayan birine gönder 🤍",
+ "hashtags": [
+  "#nostalji",
+  "#kartatili",
+  "#kardanadam",
+  "#çocukluk",
+  "#birzamanlarbiz"
+ ],
+ "characters": {
+  "ADAM": "a tired man in his mid thirties with short messy dark brown hair, light stubble and a dark green hoodie",
+  "COCUK": "a cheerful six-year-old boy with short black hair wearing a red knitted wool hat, a thick blue winter coat, a striped scarf and red mittens",
+  "ANNE": "a warm smiling mother in her thirties with dark hair in a loose bun, wearing a beige knitted cardigan",
+  "BABA": "a kind father in his late thirties with a thick black mustache and short black hair, wearing a brown sweater vest over a checked shirt"
+ },
+ "scenes": [
+  {
+   "donem": "s",
+   "prompt": "Early morning, {ADAM} scrapes snow off the windshield of his car in a modern parking lot, cold blue light, falling snow, he pauses and looks at children's footprints in the snow."
+  },
+  {
+   "donem": "s",
+   "prompt": "Close-up of {ADAM} breathing out a cloud of steam in the cold, looking toward the sound of children, nostalgic half smile."
+  },
+  {
+   "donem": "g",
+   "prompt": "Early morning in a 1990s Turkish kitchen, {BABA} and {COCUK} in pajamas listen to an old radio on the table, the boy jumps with joy, {ANNE} laughs, snow falling heavily outside the window, warm light."
+  },
+  {
+   "donem": "g",
+   "prompt": "{COCUK} builds a big snowman in a snowy 1990s apartment courtyard, a carrot nose, coal eyes, an old scarf, snowflakes falling, other low apartment buildings around."
+  },
+  {
+   "donem": "g",
+   "prompt": "{COCUK} lies on his back in the deep snow making a snow angel, laughing, rosy cheeks, snowflakes falling."
+  },
+  {
+   "donem": "g",
+   "prompt": "Wet red mittens and socks drying on top of a black cast-iron wood stove in a 1990s living room, {COCUK} with red cheeks sits next to the stove wrapped in a blanket holding a glass of hot tea, warm orange glow."
+  },
+  {
+   "donem": "g",
+   "prompt": "{ANNE} gives {COCUK} a plate of hot fried dough balls with powdered sugar next to the warm stove, snow outside the window, cozy."
+  },
+  {
+   "donem": "s",
+   "prompt": "{ADAM} stands in the snowy city park in the morning, a small snowman someone made is next to him, he gently fixes its carrot nose with a small smile."
+  }
+ ]
+}

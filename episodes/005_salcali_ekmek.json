@@ -1,0 +1,57 @@
+{
+ "id": "005",
+ "title": "Salçalı ekmek ve çizgi film",
+ "mevsim": "kis",
+ "seed": 8405,
+ "baslik": [
+  "Okuldan gelince",
+  "salçalı ekmek ve çizgi film..."
+ ],
+ "caption": "Annenin sürdüğü salçalı ekmeğin tadı hiçbir yerde yok. Sen hangisini severdin? 🍞\n\nBu anıyı yaşayan birine gönder 🤍",
+ "hashtags": [
+  "#nostalji",
+  "#salçalıekmek",
+  "#çizgifilm",
+  "#90lar",
+  "#birzamanlarbiz"
+ ],
+ "characters": {
+  "ADAM": "a tired man in his mid thirties with short messy dark brown hair, light stubble and a dark green hoodie",
+  "COCUK": "a cheerful six-year-old boy with short black hair wearing a navy blue school uniform jacket with a white collar and a red school backpack",
+  "ANNE": "a warm smiling mother in her thirties with dark hair in a loose bun, wearing a beige knitted cardigan and a floral apron"
+ },
+ "scenes": [
+  {
+   "donem": "s",
+   "prompt": "{ADAM} sits in a busy modern office at a desk eating a plastic-wrapped sandwich in front of a computer, gray light, tired nostalgic face."
+  },
+  {
+   "donem": "s",
+   "prompt": "Close-up of {ADAM} looking at the dry sandwich in his hand with a sigh, office background blurred."
+  },
+  {
+   "donem": "g",
+   "prompt": "Afternoon, {COCUK} opens the door of a cozy 1990s apartment, coming home from school with his red backpack, happy and hungry, warm hallway light."
+  },
+  {
+   "donem": "g",
+   "prompt": "A cozy 1990s Turkish kitchen, {ANNE} spreads red tomato paste and butter on a thick slice of fresh bread with a knife, {COCUK} waits next to the counter on tiptoes, warm afternoon light, a tea kettle on the stove."
+  },
+  {
+   "donem": "g",
+   "prompt": "{COCUK} takes a big bite of a slice of bread with red tomato paste, very happy, sitting on a floral sofa in a 1990s living room."
+  },
+  {
+   "donem": "g",
+   "prompt": "{COCUK} sits on the carpet very close to an old bulky tube television, eating his bread and watching with wide excited eyes, the colorful glow of the screen on his face, lace-covered TV stand."
+  },
+  {
+   "donem": "g",
+   "prompt": "{ANNE} sits on the sofa folding laundry and smiling at {COCUK} who is laughing at the television, warm cozy afternoon in a 1990s living room."
+  },
+  {
+   "donem": "s",
+   "prompt": "Evening, {ADAM} at a modern kitchen counter spreads red tomato paste on a slice of bread with a knife, a gentle smile, soft warm light."
+  }
+ ]
+}

@@ -1,0 +1,57 @@
+{
+ "id": "009",
+ "title": "Dedemle balık tutmak",
+ "mevsim": "yaz",
+ "seed": 3809,
+ "baslik": [
+  "Dedemle tuttuğumuz balıklar",
+  "hep küçüktü, anılar büyük..."
+ ],
+ "caption": "Deden sana hangi işi öğretti? Bizimki sabırla balık beklemekti 🎣\n\nBu anıyı yaşayan birine gönder 🤍",
+ "hashtags": [
+  "#nostalji",
+  "#dede",
+  "#balıktutmak",
+  "#çocukluk",
+  "#birzamanlarbiz"
+ ],
+ "characters": {
+  "ADAM": "a tired man in his mid thirties with short messy dark brown hair, light stubble and a dark green hoodie",
+  "COCUK": "a cheerful six-year-old boy with short black hair wearing a white t-shirt, a little straw hat and blue shorts",
+  "DEDE": "a cheerful thin grandfather in his seventies with a white mustache, a flat cap and a grey wool vest"
+ },
+ "scenes": [
+  {
+   "donem": "s",
+   "prompt": "{ADAM} walks along a modern city seaside promenade at sunset, he stops and watches an old man fishing at the railing, nostalgic soft look."
+  },
+  {
+   "donem": "s",
+   "prompt": "Close-up of an old wooden fishing rod leaning on a railing with the sea and sunset behind it."
+  },
+  {
+   "donem": "g",
+   "prompt": "Early morning on a small wooden pier at a calm lake in 1990s, {DEDE} and {COCUK} sit side by side holding simple fishing rods, misty water, soft golden sunrise."
+  },
+  {
+   "donem": "g",
+   "prompt": "{DEDE} teaches {COCUK} how to put bait on a hook, the boy watches with great attention, a tin bait box between them on the pier, warm morning light."
+  },
+  {
+   "donem": "g",
+   "prompt": "{COCUK} pulls up a tiny silver fish on his line, shouting with joy, {DEDE} laughs and claps, splashes of water, bright morning."
+  },
+  {
+   "donem": "g",
+   "prompt": "{DEDE} and {COCUK} share simit and cheese from a cloth bundle and drink tea from a thermos cap on the pier, a small bucket with one tiny fish beside them, peaceful lake."
+  },
+  {
+   "donem": "g",
+   "prompt": "{DEDE} and {COCUK} walk home along a dirt path by the lake, holding hands, fishing rods on their shoulders, golden afternoon light."
+  },
+  {
+   "donem": "s",
+   "prompt": "{ADAM} sits on the seaside promenade next to the old fisherman, both holding fishing rods, sunset, calm sea, gentle smiles."
+  }
+ ]
+}

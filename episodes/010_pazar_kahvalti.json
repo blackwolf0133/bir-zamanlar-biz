@@ -1,0 +1,58 @@
+{
+ "id": "010",
+ "title": "Pazar sabahı kahvaltısı",
+ "mevsim": "kis",
+ "seed": 4910,
+ "baslik": [
+  "Pazar sabahları",
+  "evimiz taze ekmek kokardı..."
+ ],
+ "caption": "Pazar kahvaltısında herkes sofrada olurdu. Sizin sofranın vazgeçilmezi neydi? 🍳\n\nBu anıyı yaşayan birine gönder 🤍",
+ "hashtags": [
+  "#nostalji",
+  "#pazarkahvaltısı",
+  "#aile",
+  "#90lar",
+  "#birzamanlarbiz"
+ ],
+ "characters": {
+  "KADIN": "a woman in her early thirties with long wavy dark brown hair, a mustard yellow knitted sweater and jeans",
+  "KIZ": "a cheerful six-year-old girl with two black braided pigtails wearing pink pajamas with small white stars",
+  "BABA": "a kind father in his late thirties with a thick black mustache and short black hair, wearing a white undershirt and pajama trousers",
+  "ANNE": "a warm smiling mother in her thirties with dark hair in a loose bun, wearing a floral house robe"
+ },
+ "scenes": [
+  {
+   "donem": "s",
+   "prompt": "Sunday morning, {KADIN} sits alone at a small modern table with a coffee cup and her phone, a single toast on a plate, gray light, nostalgic expression."
+  },
+  {
+   "donem": "s",
+   "prompt": "Close-up of {KADIN} looking at an old family photo on her phone screen, soft smile."
+  },
+  {
+   "donem": "g",
+   "prompt": "Sunday morning in a 1990s Turkish apartment, {BABA} comes in with a paper bag of warm fresh bread, steam rising, {KIZ} runs to him in her pajamas, sunny hallway."
+  },
+  {
+   "donem": "g",
+   "prompt": "A big Turkish breakfast table in a sunny 1990s kitchen: white cheese, olives, tomatoes, cucumbers, honey, jam, eggs in a pan, a double teapot on the stove, {ANNE} pours tea into tulip-shaped glasses."
+  },
+  {
+   "donem": "g",
+   "prompt": "{KIZ} dips bread into sizzling eggs with sucuk in a small copper pan on the table, happy, {BABA} laughs beside her, sunlight."
+  },
+  {
+   "donem": "g",
+   "prompt": "{BABA}, {ANNE} and {KIZ} laugh together around the breakfast table, an old radio on the shelf, lace curtains glowing in the morning sun."
+  },
+  {
+   "donem": "g",
+   "prompt": "{KIZ} helps {ANNE} carry the tea glasses on a small tray, careful and proud, sunny 1990s kitchen."
+  },
+  {
+   "donem": "s",
+   "prompt": "{KADIN} sets a full Turkish breakfast table for one in her modern apartment, with eggs in a copper pan and tea in a tulip-shaped glass, sunshine, a warm small smile."
+  }
+ ]
+}

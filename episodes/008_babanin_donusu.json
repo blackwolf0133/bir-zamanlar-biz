@@ -1,0 +1,58 @@
+{
+ "id": "008",
+ "title": "Babamın eve dönüşü",
+ "mevsim": "kis",
+ "seed": 2708,
+ "baslik": [
+  "Kapıda babamın anahtar sesi",
+  "en güzel sesti..."
+ ],
+ "caption": "Baban eve gelince kapıya koşar mıydın? Elinde ne getirirdi? 🚪\n\nBu anıyı yaşayan birine gönder 🤍",
+ "hashtags": [
+  "#nostalji",
+  "#baba",
+  "#çocukluk",
+  "#aile",
+  "#birzamanlarbiz"
+ ],
+ "characters": {
+  "ADAM": "a tired man in his mid thirties with short messy dark brown hair, light stubble and a dark green hoodie",
+  "COCUK": "a cheerful six-year-old boy with short black hair wearing a red and navy striped wool sweater",
+  "BABA": "a kind father in his late thirties with a thick black mustache and short black hair, wearing a dark winter coat and a checked scarf",
+  "ANNE": "a warm smiling mother in her thirties with dark hair in a loose bun, wearing a beige knitted cardigan"
+ },
+ "scenes": [
+  {
+   "donem": "s",
+   "prompt": "Night, {ADAM} opens the door of his quiet dark modern apartment with a key, holding a small grocery bag, nobody waiting, a lonely nostalgic look."
+  },
+  {
+   "donem": "s",
+   "prompt": "Close-up of a key turning in a door lock, soft hallway light."
+  },
+  {
+   "donem": "g",
+   "prompt": "Evening in a 1990s Turkish apartment, {COCUK} hears the door and jumps up from the carpet where he was drawing with crayons, very excited, warm lamp light."
+  },
+  {
+   "donem": "g",
+   "prompt": "{BABA} comes in through the front door with snow on his shoulders, holding a paper bag of warm simit and a bag of tangerines, {COCUK} runs to hug his legs, warm hallway light."
+  },
+  {
+   "donem": "g",
+   "prompt": "{BABA} lifts {COCUK} high into the air laughing in a cozy 1990s hallway, coats on a wooden hanger, warm light."
+  },
+  {
+   "donem": "g",
+   "prompt": "{BABA}, {ANNE} and {COCUK} sit together on a floral sofa peeling tangerines, tangerine peels on a plate, a glass of tea on the coffee table, warm cozy evening, snow outside the window."
+  },
+  {
+   "donem": "g",
+   "prompt": "{COCUK} falls asleep on the lap of {BABA} on the sofa, {BABA} gently strokes his hair, dim warm lamp light."
+  },
+  {
+   "donem": "s",
+   "prompt": "{ADAM} sits alone in his modern living room peeling a tangerine, the phone on the table showing a call screen, he smiles gently as if about to call his father, warm lamp light."
+  }
+ ]
+}

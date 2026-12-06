@@ -1,0 +1,57 @@
+{
+ "id": "004",
+ "title": "Ninemin köyünde yaz",
+ "mevsim": "yaz",
+ "seed": 7304,
+ "baslik": [
+  "Yaz tatili demek",
+  "ninemin köyü demekti..."
+ ],
+ "caption": "Çeşmede serinleyen karpuz, damda yıldızlar... Senin de bir köyün var mıydı? 🍉\n\nBu anıyı yaşayan birine gönder 🤍",
+ "hashtags": [
+  "#nostalji",
+  "#köy",
+  "#yaztatili",
+  "#nine",
+  "#birzamanlarbiz"
+ ],
+ "characters": {
+  "KADIN": "a woman in her early thirties with long wavy dark brown hair, a mustard yellow knitted sweater and jeans",
+  "KIZ": "a cheerful six-year-old girl with two black braided pigtails wearing a light blue summer dress with small white flowers and sandals",
+  "NINE": "a sweet chubby grandmother in her seventies with a white headscarf tied under the chin, a long floral skirt and a knitted vest"
+ },
+ "scenes": [
+  {
+   "donem": "s",
+   "prompt": "{KADIN} stands at a busy modern supermarket fruit stand at night holding a whole watermelon, looking at it with a nostalgic soft smile, bright fluorescent lights."
+  },
+  {
+   "donem": "s",
+   "prompt": "Close-up of {KADIN} gently knocking on the watermelon with her knuckles to listen, eyes closed, a small smile."
+  },
+  {
+   "donem": "g",
+   "prompt": "A sunny Anatolian village in summer, a stone house with a wooden balcony and a vine canopy, a stone water fountain in the garden, a big watermelon cooling in the fountain water, {KIZ} splashes water and laughs, bright blue sky."
+  },
+  {
+   "donem": "g",
+   "prompt": "{NINE} cuts a big red watermelon on a low wooden table under a grape vine canopy, {KIZ} waits with big happy eyes, dappled sunlight, chickens in the garden."
+  },
+  {
+   "donem": "g",
+   "prompt": "{KIZ} eats a big slice of watermelon, juice on her chin, sitting next to {NINE} on a wooden bench in a sunny village garden, laughing together."
+  },
+  {
+   "donem": "g",
+   "prompt": "Summer night on a flat village rooftop, {KIZ} lies on a mattress under a mosquito net next to {NINE}, both looking up at a sky full of stars and the milky way, warm peaceful."
+  },
+  {
+   "donem": "g",
+   "prompt": "{NINE} tells a story to {KIZ} on the rooftop at night, pointing up at the stars, a small oil lamp beside them, crickets, deep blue starry sky."
+  },
+  {
+   "donem": "s",
+   "prompt": "Night, {KADIN} sits alone on a small modern apartment balcony eating a slice of watermelon, looking up at a city sky with only a few stars, gentle wistful smile."
+  }
+ ]
+}

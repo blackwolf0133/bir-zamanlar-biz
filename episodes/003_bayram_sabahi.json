@@ -1,0 +1,58 @@
+{
+ "id": "003",
+ "title": "Bayram sabahı",
+ "mevsim": "kis",
+ "seed": 6203,
+ "baslik": [
+  "Yeni ayakkabılarla uyurduk,",
+  "bayram sabahı gelsin diye..."
+ ],
+ "caption": "Bayram sabahının o heyecanı... Sen de yeni ayakkabılarınla mı uyurdun? 👟\n\nBu anıyı yaşayan birine gönder 🤍",
+ "hashtags": [
+  "#nostalji",
+  "#bayram",
+  "#çocukluk",
+  "#harçlık",
+  "#birzamanlarbiz"
+ ],
+ "characters": {
+  "ADAM": "a tired man in his mid thirties with short messy dark brown hair, light stubble and a dark green hoodie",
+  "COCUK": "a cheerful six-year-old boy with short black hair wearing a little white shirt with a small clip-on bow tie and grey trousers",
+  "DEDE": "a cheerful thin grandfather in his seventies with a white mustache, a flat cap and a grey wool vest",
+  "NINE": "a sweet chubby grandmother in her seventies with a white headscarf tied under the chin, a long floral skirt and a knitted vest"
+ },
+ "scenes": [
+  {
+   "donem": "s",
+   "prompt": "{ADAM} stands in a modern shoe store at night holding a new pair of shiny black shoes in his hands, looking at them with a nostalgic half smile, bright shelves of shoes around."
+  },
+  {
+   "donem": "s",
+   "prompt": "Close-up of a new shoe box with tissue paper and a pair of small shiny black children's shoes inside, soft light."
+  },
+  {
+   "donem": "g",
+   "prompt": "Night in a 1990s child's bedroom, {COCUK} sleeps in a small bed happily hugging a shoe box with new shiny black shoes, his new holiday clothes neatly laid on a chair, moonlight through lace curtains."
+  },
+  {
+   "donem": "g",
+   "prompt": "Morning holiday visit in a 1990s Turkish living room, {COCUK} kisses the hand of {DEDE} and touches it to his forehead, {DEDE} smiles warmly, sunlight through lace curtains, a crystal candy bowl on the coffee table."
+  },
+  {
+   "donem": "g",
+   "prompt": "{DEDE} puts a shiny coin and a folded banknote into the small hand of {COCUK}, the boy's eyes are wide with joy, warm morning light."
+  },
+  {
+   "donem": "g",
+   "prompt": "{NINE} holds out a crystal bowl full of colorful wrapped candies and Turkish delight to {COCUK}, the boy picks a candy with a big grin, cozy living room with a patterned carpet."
+  },
+  {
+   "donem": "g",
+   "prompt": "{COCUK} runs happily down a sunny 1990s neighborhood street in his new shiny black shoes and white shirt, holding his coins, other buildings decorated, bright morning."
+  },
+  {
+   "donem": "s",
+   "prompt": "{ADAM} sits on a bench in a modern city at night, wearing new shiny black shoes, looking at a single wrapped candy in his palm, gentle smile, quiet street lights."
+  }
+ ]
+}
