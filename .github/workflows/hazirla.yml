@@ -79,7 +79,10 @@ jobs:
         id: var
         run: |
           n=$(python3 -c "import json;print(len(json.load(open('${{ needs.sec.outputs.path }}'))['scenes']))")
-          if [ "${{ matrix.sahne }}" -le "$n" ]; then echo "go=1" >> "$GITHUB_OUTPUT"; else echo "Bu anıda ${{ matrix.sahne }}. sahne yok"; fi
+          if [ "${{ matrix.sahne }}" -gt "$n" ]; then echo "Bu anıda ${{ matrix.sahne }}. sahne yok"; exit 0; fi
+          F="cizimler/${{ needs.sec.outputs.id }}/sahne${{ matrix.sahne }}.png"
+          if [ -f "$F" ]; then mkdir -p out && cp "$F" out/ && echo "Elle hazırlanmış çizim kullanılıyor: $F" && echo "hazir=1" >> "$GITHUB_OUTPUT"
+          else echo "go=1" >> "$GITHUB_OUTPUT"; fi
       - uses: actions/setup-python@v5
         if: steps.var.outputs.go == '1'
         with:
@@ -113,7 +116,7 @@ jobs:
           PYTHONUNBUFFERED: "1"
         run: python -m engine.ciz "${{ needs.sec.outputs.path }}" ${{ matrix.sahne }} ~/sdbin/sd-cli out
       - name: Sürüme ekle
-        if: always() && steps.var.outputs.go == '1'
+        if: always() && (steps.var.outputs.go == '1' || steps.var.outputs.hazir == '1')
         env:
           GH_TOKEN: ${{ github.token }}
         run: |
