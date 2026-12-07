@@ -2,7 +2,7 @@
  "aktif": true,
  "audio_volume": 100,
  "video_volume": 0,
- "not": "Sesler paylaşım sırasına göre (state/posted.json kayıt sayısı) dönüşümlü kullanılır; yeni sesler listenin sonuna eklenir.",
+ "not": "Sesler paylaşım sırasına göre (state/posted.json kayıt sayısı) dönüşümlü kullanılır; yeni sesler listenin sonuna eklenir. Yeni ses eklemeden önce 'Ses test' iş akışıyla dene (paylaşmadan kapsayıcı oluşturur). Sadece 'Ses ara' sonuçlarında çıkan sesler eklenebiliyor.",
  "sesler": [
   {
    "audio_id": "26724397020506375",
@@ -18,31 +18,6 @@
    "audio_id": "26170504225923162",
    "title": "Canım Kardeşim Film Müziği",
    "artist": "orijinal ses"
-  },
-  {
-   "audio_id": "738981607538926",
-   "title": "kullanıcı seçimi 1",
-   "artist": ""
-  },
-  {
-   "audio_id": "1213590910366858",
-   "title": "kullanıcı seçimi 2",
-   "artist": ""
-  },
-  {
-   "audio_id": "2312065572206128",
-   "title": "kullanıcı seçimi 3",
-   "artist": ""
-  },
-  {
-   "audio_id": "1847164678775115",
-   "title": "kullanıcı seçimi 4",
-   "artist": ""
-  },
-  {
-   "audio_id": "291506161417829",
-   "title": "kullanıcı seçimi 5",
-   "artist": ""
   }
  ],
  "kullanici_listesi_bulunamayan": [
@@ -52,5 +27,37 @@
   "Cahit Berkay - Öğretmen",
   "Moğollar - Bu Nasıl Dünya"
  ],
- "sira_baslangic": 1
+ "sira_baslangic": 1,
+ "yetkisiz": [
+  {
+   "audio_id": "738981607538926",
+   "title": "kullanıcı seçimi 1",
+   "artist": "",
+   "neden": "Audio API: 'audio_id REELS için geçerli değil' (üçüncü taraf kullanımına izinli değil), 7 Aralık testi"
+  },
+  {
+   "audio_id": "1213590910366858",
+   "title": "kullanıcı seçimi 2",
+   "artist": "",
+   "neden": "Audio API: 'audio_id REELS için geçerli değil' (üçüncü taraf kullanımına izinli değil), 7 Aralık testi"
+  },
+  {
+   "audio_id": "2312065572206128",
+   "title": "kullanıcı seçimi 3",
+   "artist": "",
+   "neden": "Audio API: 'audio_id REELS için geçerli değil' (üçüncü taraf kullanımına izinli değil), 7 Aralık testi"
+  },
+  {
+   "audio_id": "1847164678775115",
+   "title": "kullanıcı seçimi 4",
+   "artist": "",
+   "neden": "Audio API: 'audio_id REELS için geçerli değil' (üçüncü taraf kullanımına izinli değil), 7 Aralık testi"
+  },
+  {
+   "audio_id": "291506161417829",
+   "title": "kullanıcı seçimi 5",
+   "artist": "",
+   "neden": "Audio API: 'audio_id REELS için geçerli değil' (üçüncü taraf kullanımına izinli değil), 7 Aralık testi"
+  }
+ ]
 }
