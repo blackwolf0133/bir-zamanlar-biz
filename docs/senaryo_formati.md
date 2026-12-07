@@ -19,3 +19,5 @@ ikinci satır "..." ile biter), `caption` (soru + emoji, boş satır, "Seninle b
 ## Müzik ve son yazı (7 Aralık, kullanıcı isteği)
 - Müzik `engine/muzik.py`: 90'lar havasında ÖZGÜN ve telifsiz (org, bağlama, klasik gitar, piyano + kaset efekti). Gerçek şarkı/telifli müzik ASLA eklenmez.
 - Videonun son ~4 sn'sinde: "Özlenen günler..." / "Seninle birlikte özleyecek" / "arkadaşına gönder ♡" (engine/video.py, `son_yazi` alanıyla değiştirilebilir).
+- Lisanslı hazır müzik: `assets/muzik/katalog.json` (yalnız lisansı doğrulanmış CC BY / CC BY-SA / CC0, `onay: true`). Varsa robot anının seed'ine göre birini seçer,
+  en uygun ~28 sn'lik bölümü alır ve açıklamaya "🎵 Müzik: Sanatçı – Parça (lisans)" satırını ekler. Anıda `"parca": "dosya.mp3"` ile belirli bir parça, `"parca": "kendi"` ile özgün müzik seçilebilir.

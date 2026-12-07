@@ -171,14 +171,45 @@ class Bolum:
     # ---------------- ses ----------------
     def ses(self):
         n = int((self.sure + 1) * SR)
-        from engine.muzik import muzik as muzik90
-        mz, duzen = muzik90(self.sure, int(self.ep.get("seed", 1)), self.ep.get("duzen"))
-        print("müzik düzeni:", duzen, flush=True)
+        from engine.parca import secilen_parca, yol
+        pr = secilen_parca(self.ep)
+        if pr:
+            mz = hazir_muzik(yol(pr), self.sure)
+            print("müzik:", pr["sanatci"], "-", pr["parca"], flush=True)
+        else:
+            from engine.muzik import muzik as muzik90
+            mz, duzen = muzik90(self.sure, int(self.ep.get("seed", 1)), self.ep.get("duzen"))
+            print("müzik düzeni:", duzen, flush=True)
         x = mz * .9 + ortam(self, n)[:len(mz)] * .7
         x = x[:int(self.sure * SR)]
         m = len(x)
         x *= np.minimum(1, np.minimum(np.arange(m) / (SR * .3), (m - np.arange(m)) / (SR * 2.0)))
         return x / (np.abs(x).max() / .9)
+
+
+def hazir_muzik(p, sure):
+    """Lisanslı parçadan videonun süresi kadar en uygun bölümü al (sessiz giriş/çıkışları atla,
+    enerjisi yüksek ama ani zirvesi olmayan bölüm), yumuşak gir/çık."""
+    raw = subprocess.run(["ffmpeg", "-v", "error", "-i", p, "-f", "f32le", "-ac", "1", "-ar", str(SR), "-"],
+                         capture_output=True, check=True).stdout
+    x = np.frombuffer(raw, np.float32).astype(np.float64)
+    n = int(sure * SR)
+    if len(x) <= n:
+        x = np.pad(x, (0, n - len(x) + 1))
+        bas = 0
+    else:
+        blok = SR // 2
+        e = np.sqrt(np.convolve(x ** 2, np.ones(blok) / blok, "valid")[::blok])
+        w = int(sure * 2)
+        best, bas = -1e9, 0
+        for i in range(0, max(1, len(e) - w)):
+            seg = e[i:i + w]
+            puan = seg.mean() - .6 * seg.std() - (0.3 if i * .5 < 6 else 0)  # baştaki girişi biraz cezalandır
+            if puan > best:
+                best, bas = puan, i * blok
+    y = x[bas:bas + n].copy()
+    y *= np.minimum(1, np.minimum(np.arange(n) / (SR * 1.2), (n - np.arange(n)) / (SR * 2.2)))
+    return y / max(1e-6, np.abs(y).max()) * .85
 
 
 def nota(n):

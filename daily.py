@@ -22,7 +22,7 @@ import sys
 
 ROOT = os.path.dirname(os.path.abspath(__file__))
 STATE = os.path.join(ROOT, "state", "posted.json")
-AI_NOTE = "Görseller ve müzik yapay zekâ / bilgisayar ile üretildi; hikâyeler özgündür."
+AI_NOTE = "Görseller yapay zekâ ile üretildi; hikâyeler özgündür."
 
 
 import time as _t
@@ -128,7 +128,9 @@ def cmd_pick_publish(_):
 
 
 def caption(ep):
-    return f"{ep['caption']}\n\n{AI_NOTE}\n\n{' '.join(ep.get('hashtags', [])[:5])}"
+    from engine.parca import kredi
+    k = kredi(ep) or "🎵 Müzik: Bir Zamanlar Biz (özgün)"
+    return f"{ep['caption']}\n\n{AI_NOTE}\n{k}" + f"\n\n{' '.join(ep.get('hashtags', [])[:5])}"
 
 
 def cmd_caption(a):
