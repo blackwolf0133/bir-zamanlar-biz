@@ -1,7 +1,7 @@
 # Anı formatı (episodes/NNN_slug.json)
 
-Alanlar: `id`, `title`, `mevsim` ("kis" / "yaz": ortam sesi), `seed` (benzersiz), `baslik` (üstte sabit 2 satır, her biri ≤ 28 karakter,
-ikinci satır "..." ile biter), `caption` (soru + emoji, boş satır, "Bu anıyı yaşayan birine gönder 🤍"), `hashtags` (TAM 5, sonuncusu #birzamanlarbiz),
+Alanlar: `id`, `duzen` (isteğe bağlı müzik: "org" / "baglama" / "gitar" / "piyano"; boşsa seed seçer), `title`, `mevsim` ("kis" / "yaz": ortam sesi), `seed` (benzersiz), `baslik` (üstte sabit 2 satır, her biri ≤ 28 karakter,
+ikinci satır "..." ile biter), `caption` (soru + emoji, boş satır, "Seninle birlikte özleyecek arkadaşına gönder 🤍"), `hashtags` (TAM 5, sonuncusu #birzamanlarbiz),
 `characters` ({AD: İngilizce ayırt edici tarif}), `scenes` (TAM 8: `{"donem": "s"|"g", "prompt": "..."}`).
 
 ## Kurgu (8 sahne)
@@ -15,3 +15,7 @@ ikinci satır "..." ile biter), `caption` (soru + emoji, boş satır, "Bu anıy�
 - Karakter tarifleri bölüm içinde tutarlı (aynı kıyafet); ADAM/KADIN tarifleri tools/anilar.py'deki gibi sabit.
 - Mevsim çeşitliliği: kış ve yaz anılarını sırayla karıştır; aynı konu tekrar etmesin.
 - Başka hesapların videolarını, çizimlerini, metinlerini ASLA kopyalama.
+
+## Müzik ve son yazı (7 Aralık, kullanıcı isteği)
+- Müzik `engine/muzik.py`: 90'lar havasında ÖZGÜN ve telifsiz (org, bağlama, klasik gitar, piyano + kaset efekti). Gerçek şarkı/telifli müzik ASLA eklenmez.
+- Videonun son ~4 sn'sinde: "Özlenen günler..." / "Seninle birlikte özleyecek" / "arkadaşına gönder ♡" (engine/video.py, `son_yazi` alanıyla değiştirilebilir).

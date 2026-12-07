@@ -28,7 +28,7 @@ class Bolum:
         if "sure" not in sc[0]:
             sure[0] = 3.6
         if "sure" not in sc[-1]:
-            sure[-1] = 4.6
+            sure[-1] = 5.4  # sondaki "gönder" yazısına yer
         self.plan = []
         t = 0.0
         for i, s in enumerate(sc):
@@ -48,6 +48,9 @@ class Bolum:
         self.toz = [(r.uniform(0, W), r.uniform(0, H), r.uniform(2, 6), r.uniform(.2, .7), r.uniform(0, 6.28))
                     for _ in range(70)]
         self.fnt = ImageFont.truetype(FONT, 64)
+        self.fnt_son1 = ImageFont.truetype(os.path.join(ROOT, "fonts", "Poppins-Medium.ttf"), 50)
+        self.fnt_son2 = ImageFont.truetype(FONT, 58)
+        self.son = ep.get("son_yazi", ["Özlenen günler...", "Seninle birlikte özleyecek", "arkadaşına gönder"])
         self.baslik = ep.get("baslik", [])
         self.grain_rng = np.random.default_rng(2)
 
@@ -131,12 +134,47 @@ class Bolum:
         if any(p["d"] == "g" for p in ak):
             self._toz(img, t)
         self._yazi(img, t)
+        self._son(img, t)
         return img.convert("RGB")
+
+    def _son(self, img, t):
+        """Son 4 sn: 'Özlenen günler... Seninle birlikte özleyecek arkadaşına gönder ♡'"""
+        bas = self.sure - 4.2
+        if t < bas or not self.son:
+            return
+        lay = Image.new("RGBA", (W, H), (0, 0, 0, 0))
+        d = ImageDraw.Draw(lay)
+        y = 1330
+        for i, s in enumerate(self.son):
+            al = min(1, max(0, (t - bas - i * .45) / .6)) * min(1, max(0, (self.sure - .15 - t) / .5))
+            if al <= 0:
+                continue
+            f = self.fnt_son1 if i == 0 else self.fnt_son2
+            col = (255, 226, 180) if i == 0 else (255, 255, 255)
+            d.text((W / 2, y), s, font=f, fill=col + (int(255 * al),), anchor="mm", stroke_width=4,
+                   stroke_fill=(0, 0, 0, int(140 * al)))
+            if i == len(self.son) - 1:  # kalp
+                tw = d.textlength(s, font=f)
+                cx, cy, r = W / 2 + tw / 2 + 44, y + 2, 15
+                hk = [(cx, cy + r * 1.5)]
+                for a in np.linspace(0, 2 * np.pi, 60):
+                    hx = 16 * np.sin(a) ** 3
+                    hy = 13 * np.cos(a) - 5 * np.cos(2 * a) - 2 * np.cos(3 * a) - np.cos(4 * a)
+                    hk.append((cx + hx * r / 16 * 1.6, cy - hy * r / 16 * 1.6))
+                d.polygon(hk[1:], fill=(235, 70, 80, int(255 * al)), outline=(0, 0, 0, int(120 * al)))
+            y += 80 if i == 0 else 74
+        sh = lay.getchannel("A").filter(ImageFilter.GaussianBlur(12)).point(lambda v: int(v * .5))
+        gl = Image.new("RGBA", (W, H), (0, 0, 0, 0)); gl.putalpha(sh)
+        img.alpha_composite(gl, (0, 6))
+        img.alpha_composite(lay)
 
     # ---------------- ses ----------------
     def ses(self):
         n = int((self.sure + 1) * SR)
-        x = muzik(self.sure, int(self.ep.get("seed", 1))) + ortam(self, n)
+        from engine.muzik import muzik as muzik90
+        mz, duzen = muzik90(self.sure, int(self.ep.get("seed", 1)), self.ep.get("duzen"))
+        print("müzik düzeni:", duzen, flush=True)
+        x = mz * .9 + ortam(self, n)[:len(mz)] * .7
         x = x[:int(self.sure * SR)]
         m = len(x)
         x *= np.minimum(1, np.minimum(np.arange(m) / (SR * .3), (m - np.arange(m)) / (SR * 2.0)))

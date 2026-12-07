@@ -9,7 +9,7 @@ ANNE = "a warm smiling mother in her thirties with dark hair in a loose bun"
 NINE = "a sweet chubby grandmother in her seventies with a white headscarf tied under the chin, a long floral skirt and a knitted vest"
 DEDE = "a cheerful thin grandfather in his seventies with a white mustache, a flat cap and a grey wool vest"
 ETIKET = "#birzamanlarbiz"
-CAGRI = "Bu anıyı yaşayan birine gönder 🤍"
+CAGRI = "Seninle birlikte özleyecek arkadaşına gönder 🤍"
 
 
 def cocuk(kiyafet):
