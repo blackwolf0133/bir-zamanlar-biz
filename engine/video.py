@@ -173,6 +173,14 @@ class Bolum:
         n = int((self.sure + 1) * SR)
         from engine.parca import secilen_parca, yol
         pr = secilen_parca(self.ep)
+        if ig_ses_aktif(self.ep):
+            # 7 Aralık: videoda müzik olursa Instagram onu tanıyıp etiketliyor ve seçilen Instagram sesini uygulamıyor.
+            # Instagram sesi kullanılacaksa video müziksiz (yalnız çok hafif ortam sesi) üretilir.
+            print("müzik: yok (Instagram sesi eklenecek)", flush=True)
+            n = int(self.sure * SR)
+            x = ortam(self, n + SR)[:n] * .25
+            x *= np.minimum(1, np.minimum(np.arange(n) / (SR * .3), (n - np.arange(n)) / (SR * 2.0)))
+            return x
         if pr:
             mz = hazir_muzik(yol(pr), self.sure)
             print("müzik:", pr["sanatci"], "-", pr["parca"], flush=True)
@@ -210,6 +218,16 @@ def hazir_muzik(p, sure):
     y = x[bas:bas + n].copy()
     y *= np.minimum(1, np.minimum(np.arange(n) / (SR * 1.2), (n - np.arange(n)) / (SR * 2.2)))
     return y / max(1e-6, np.abs(y).max()) * .85
+
+
+def ig_ses_aktif(ep):
+    if ep.get("ig_ses") == "yok":
+        return False
+    try:
+        k = json.load(open(os.path.join(ROOT, "kanal", "ig_ses.json"), encoding="utf-8"))
+    except (OSError, ValueError):
+        return False
+    return bool(k.get("aktif") and (k.get("sesler") or ep.get("ig_ses")))
 
 
 def nota(n):
@@ -328,7 +346,7 @@ def render_episode(ep_path, img_dir, out):
                           "-r", str(FPS), "-i", "-", "-f", "s16le", "-ar", str(SR), "-ac", "1", "-i", raw,
                           "-c:v", "libx264", "-preset", "veryfast", "-crf", "19", "-pix_fmt", "yuv420p",
                           "-profile:v", "main", "-r", str(FPS), "-c:a", "aac", "-b:a", "160k", "-ar", "48000",
-                          "-af", "loudnorm=I=-15:TP=-1.5", "-shortest", "-movflags", "+faststart", out],
+                          "-af", ("volume=1.0" if ig_ses_aktif(ep) else "loudnorm=I=-15:TP=-1.5"), "-shortest", "-movflags", "+faststart", out],
                          stdin=subprocess.PIPE)
     for f in range(b.nf):
         p.stdin.write(b.kare(f).tobytes())
