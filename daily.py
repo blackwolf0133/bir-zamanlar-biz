@@ -232,7 +232,7 @@ def paylas_tekrarli(publisher, video_path, video_url, caption, deneme=4, audio=N
             return publisher.publish_reel(video_path=path, video_url=url, caption=caption, audio=audio)
         except publisher.PublishError as e:
             if audio and "media_publish" not in str(e) and ("audio" in str(e).lower() or "517" in str(e)):
-                print(f"::warning::Instagram müziği eklenemedi, kendi müziğimizle paylaşılıyor: {str(e)[:200]}", flush=True)
+                print(f"::warning::Instagram müziği eklenemedi, kendi müziğimizle paylaşılıyor: {str(e)[:900]}", flush=True)
                 audio = None
                 continue
             if "media_publish" in str(e) or n == deneme - 1:

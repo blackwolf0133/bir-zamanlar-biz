@@ -1,0 +1,28 @@
+# Ses eklemeyi paylaşmadan dener (yalnız kapsayıcı oluşturur, media_publish yok).
+name: Ses test
+on:
+  workflow_dispatch:
+    inputs:
+      sesler:
+        description: "audio_id'ler, boşlukla"
+        required: true
+      video_url:
+        description: "herkese açık mp4"
+        default: "https://github.com/blackwolf0133/bir-zamanlar-biz/releases/download/hazir-002/002.mp4"
+jobs:
+  test:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+      - run: pip install -r requirements.txt
+      - env:
+          IG_ACCESS_TOKEN: ${{ secrets.IG_ACCESS_TOKEN }}
+          IG_USER_ID: ${{ secrets.IG_USER_ID }}
+          IG_USERNAME: ${{ vars.IG_USERNAME || secrets.IG_USERNAME || 'bir.zamanlar.biz.tr' }}
+          IG_KIMLIK: "17841469240742351"
+          SESLER: ${{ inputs.sesler }}
+          VIDEO_URL: ${{ inputs.video_url }}
+        run: python tools/ses_test.py
