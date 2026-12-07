@@ -1,7 +1,70 @@
 {
-    "aktif": false,
-    "audio_volume": 100,
-    "video_volume": 0,
-    "not": "Instagram müzik kütüphanesi (Audio API). aktif=true olunca sesler sırayla eklenir; video_volume=0 -> kendi müziğimiz kısılır.",
-    "sesler": []
+ "aktif": true,
+ "audio_volume": 100,
+ "video_volume": 0,
+ "not": "Instagram müzik kütüphanesi (Audio API, Facebook ile giriş). Sesler anı numarasına göre sırayla eklenir; video_volume=0 -> kendi müziğimiz kısılır. Ses eklenemezse robot kendi müziğiyle paylaşır. Yeni ses bulmak: 'Ses ara' iş akışı.",
+ "sesler": [
+  {
+   "audio_id": "954265876232572",
+   "title": "Nostalgic Piano Reverie",
+   "artist": "Daria Novo"
+  },
+  {
+   "audio_id": "793029340081786",
+   "title": "Nostalgia (Instrumental)",
+   "artist": "Alex Blue"
+  },
+  {
+   "audio_id": "134367083941949",
+   "title": "Moments Emotional",
+   "artist": "Scott Dugdale"
+  },
+  {
+   "audio_id": "1422454903043198",
+   "title": "Those Days",
+   "artist": "Giulio Cercato"
+  },
+  {
+   "audio_id": "1948204605868301",
+   "title": "Old Playground",
+   "artist": "Danny Peter Wolf"
+  },
+  {
+   "audio_id": "2455125054821634",
+   "title": "Reflections (Instrumental)",
+   "artist": "Ella Joy Meir"
+  },
+  {
+   "audio_id": "628852112377838",
+   "title": "Memories From Another Life",
+   "artist": "Daria Novo"
+  },
+  {
+   "audio_id": "1830191324809681",
+   "title": "Photographs",
+   "artist": "stereogully"
+  }
+ ],
+ "turkce_adaylar": [
+  {
+   "audio_id": "744626673451524",
+   "title": "Yalnızmışım Meğer",
+   "artist": "SIRMA"
+  },
+  {
+   "audio_id": "382714362656666",
+   "title": "Sari Gelin",
+   "artist": "Mike Block"
+  },
+  {
+   "audio_id": "632255270819595",
+   "title": "Asam Dedim",
+   "artist": "Sinan Cem Eroğlu"
+  },
+  {
+   "audio_id": "1481058348685876",
+   "title": "Yildiz Aksam",
+   "artist": "Mike Block"
+  }
+ ]
 }
