@@ -80,6 +80,7 @@ jobs:
           IG_ACCESS_TOKEN: ${{ secrets.IG_ACCESS_TOKEN }}
           IG_MODE: ${{ vars.IG_MODE }}
           IG_USERNAME: ${{ vars.IG_USERNAME || secrets.IG_USERNAME || 'bir.zamanlar.biz.tr' }}
+          IG_KIMLIK: "17841469240742351"   # @bir.zamanlar.biz.tr (IG_USER_ID secret yoksa)
         run: |
           ID="${{ steps.sec.outputs.id }}"
           python daily.py publish "$ID" --video-path "out/${ID}.mp4" \
