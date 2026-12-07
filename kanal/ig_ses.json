@@ -1,0 +1,7 @@
+{
+    "aktif": false,
+    "audio_volume": 100,
+    "video_volume": 0,
+    "not": "Instagram müzik kütüphanesi (Audio API). aktif=true olunca sesler sırayla eklenir; video_volume=0 -> kendi müziğimiz kısılır.",
+    "sesler": []
+}

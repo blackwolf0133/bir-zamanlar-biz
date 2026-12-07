@@ -127,10 +127,10 @@ def cmd_pick_publish(_):
     set_output("id", eid)
 
 
-def caption(ep):
+def caption(ep, ig_ses=False):
     from engine.parca import kredi
-    k = kredi(ep) or "🎵 Müzik: Bir Zamanlar Biz (özgün)"
-    return f"{ep['caption']}\n\n{AI_NOTE}\n{k}" + f"\n\n{' '.join(ep.get('hashtags', [])[:5])}"
+    k = "" if ig_ses else (kredi(ep) or "🎵 Müzik: Bir Zamanlar Biz (özgün)")
+    return f"{ep['caption']}\n\n{AI_NOTE}" + (f"\n{k}" if k else "") + f"\n\n{' '.join(ep.get('hashtags', [])[:5])}"
 
 
 def cmd_caption(a):
@@ -185,7 +185,27 @@ def guvenli_yukle(path, video_url):
         return None
 
 
-def paylas_tekrarli(publisher, video_path, video_url, caption, deneme=4):
+def ig_ses_sec(ep):
+    """kanal/ig_ses.json: Instagram müzik kütüphanesinden seçilmiş sesler. Anıda "ig_ses": audio_id ya da "yok" olabilir."""
+    try:
+        k = json.load(open(os.path.join(ROOT, "kanal", "ig_ses.json"), encoding="utf-8"))
+    except (OSError, ValueError):
+        return None
+    if not k.get("aktif") or ep.get("ig_ses") == "yok":
+        return None
+    sesler = [x for x in k.get("sesler", []) if x.get("audio_id")]
+    sec = None
+    if ep.get("ig_ses"):
+        sec = next((x for x in sesler if str(x["audio_id"]) == str(ep["ig_ses"])), {"audio_id": ep["ig_ses"], "title": "?"})
+    elif sesler:
+        sec = sesler[int(ep["id"]) % len(sesler)]
+    if not sec:
+        return None
+    return {"audio_id": str(sec["audio_id"]), "audio_volume": int(k.get("audio_volume", 100)),
+            "video_volume": int(k.get("video_volume", 0)), "_ad": f"{sec.get('title', '')} – {sec.get('artist', '')}"}
+
+
+def paylas_tekrarli(publisher, video_path, video_url, caption, deneme=4, audio=None):
     """Meta videoyu arada bir işleyemiyor (ProcessingFailedError / Transcoding Error / 2207082).
     Hata yayınlamadan ÖNCEKİ aşamadaysa yeni bir yükleme kaydıyla tekrar dener:
     1. deneme: asıl video adresten; sonra Instagram'ın en sorunsuz kabul ettiği biçime yeniden kodlanmış video
@@ -207,9 +227,13 @@ def paylas_tekrarli(publisher, video_path, video_url, caption, deneme=4):
         try:
             if n in (0, 3) and g_url:
                 # Önce klasik yol: yeniden kodlanmış videoyu Meta adresten indirsin (15 Kasım testinde tek çalışan yol)
-                return publisher.publish_reel(video_path=None, video_url=g_url, caption=caption, klasik=True)
-            return publisher.publish_reel(video_path=path, video_url=url, caption=caption)
+                return publisher.publish_reel(video_path=None, video_url=g_url, caption=caption, klasik=True, audio=audio)
+            return publisher.publish_reel(video_path=path, video_url=url, caption=caption, audio=audio)
         except publisher.PublishError as e:
+            if audio and "media_publish" not in str(e) and ("audio" in str(e).lower() or "517" in str(e)):
+                print(f"::warning::Instagram müziği eklenemedi, kendi müziğimizle paylaşılıyor: {str(e)[:200]}", flush=True)
+                audio = None
+                continue
             if "media_publish" in str(e) or n == deneme - 1:
                 raise
             bekle = 60 * min(n + 1, 2)
@@ -247,10 +271,15 @@ def hikaye_paylas(publisher, video_path, video_url):
 def cmd_publish(a):
     import publisher
     _, ep = find(a.id)
-    res = paylas_tekrarli(publisher, a.video_path, a.video_url, caption(ep))
+    ses = ig_ses_sec(ep)
+    ad = ses.pop("_ad") if ses else None
+    if ses:
+        print(f"Instagram müziği: {ad} ({ses['audio_id']})", flush=True)
+    res = paylas_tekrarli(publisher, a.video_path, a.video_url, caption(ep, ig_ses=bool(ses)), audio=ses)
     st = load_state()
     st["posted"].append({"id": ep["id"], "title": ep["title"], "date": today_tr(), "slot": saat_kapisi.gecerli_slot()[0] or "",
-                         "media_id": res["media_id"], "permalink": res.get("permalink")})
+                         "media_id": res["media_id"], "permalink": res.get("permalink"),
+                         **({"ig_ses": ad} if ses else {})})
     save_state(st)
     print(f"Paylaşıldı: {ep['title']} -> {res.get('permalink')}")
     hid = hikaye_paylas(publisher, a.video_path, a.video_url)
