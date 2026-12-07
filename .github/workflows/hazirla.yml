@@ -11,7 +11,7 @@ on:
         description: "Belirli anıları yeniden üret (ör. 003 004). Boşsa sıradaki."
         default: ""
       sahneler:
-        description: "Sadece bu sahneleri yeniden çiz (ör. 6 7); diğerleri mevcut cizim-<id> sürümünden"
+        description: "Sadece bu sahneleri yeniden çiz (ör. 6 7; 0 = hiç çizme, sadece yeniden birleştir); diğerleri mevcut cizim-<id> sürümünden"
         default: ""
 
 permissions:
@@ -172,7 +172,7 @@ jobs:
           if [ "$bekleyen" != "0" ]; then
             echo "::warning::Sırada bekleyen bir Hazırla var, zincir başlatılmadı."
           elif [ -n "${{ needs.sec.outputs.rest }}" ]; then
-            gh workflow run hazirla.yml -f bolum="${{ needs.sec.outputs.rest }}" --repo "${{ github.repository }}"
+            gh workflow run hazirla.yml -f bolum="${{ needs.sec.outputs.rest }}" -f sahneler="${{ inputs.sahneler }}" --repo "${{ github.repository }}"
           else
             gh workflow run hazirla.yml --repo "${{ github.repository }}"
           fi
