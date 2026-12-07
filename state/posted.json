@@ -1,16 +1,5 @@
 {
-  "posted": [
-    {
-      "id": "001",
-      "title": "Sobanın başında kestane",
-      "date": "2026-12-07",
-      "slot": "",
-      "media_id": "18239319016325459",
-      "permalink": "https://www.instagram.com/reel/DgpAztLTKDW/",
-      "ig_ses": "kullanıcı seçimi 1 – ",
-      "story_id": "18112420178258271"
-    }
-  ],
+  "posted": [],
   "silinen": [
     {
       "id": "001",
@@ -21,6 +10,17 @@
       "permalink": "https://www.instagram.com/reel/Dgow1Mtvib_/",
       "story_id": "18059928482587218",
       "not": "kullanıcı sildi; Instagram müziğiyle yeniden paylaşılacak (7 Aralık)"
+    },
+    {
+      "id": "001",
+      "title": "Sobanın başında kestane",
+      "date": "2026-12-07",
+      "slot": "",
+      "media_id": "18239319016325459",
+      "permalink": "https://www.instagram.com/reel/DgpAztLTKDW/",
+      "ig_ses": "kullanıcı seçimi 1 – ",
+      "story_id": "18112420178258271",
+      "not_": "kullanıcı sildi (müziksiz çıktı); Düş Bitti ile yeniden"
     }
   ]
 }
