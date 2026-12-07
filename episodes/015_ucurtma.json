@@ -1,0 +1,58 @@
+{
+ "id": "015",
+ "duzen": "baglama",
+ "title": "Babamla uçurtma",
+ "mevsim": "yaz",
+ "seed": 9415,
+ "baslik": [
+  "Gazete kâğıdından uçurtma",
+  "gökyüzüne kadar çıkardı..."
+ ],
+ "caption": "Uçurtmanı kendin mi yapardın? Kuyruğuna ne bağlardınız? 🪁\n\nSeninle birlikte özleyecek arkadaşına gönder 🤍",
+ "hashtags": [
+  "#nostalji",
+  "#uçurtma",
+  "#baba",
+  "#çocukluk",
+  "#birzamanlarbiz"
+ ],
+ "characters": {
+  "ADAM": "a tired man in his mid thirties with short messy dark brown hair, light stubble and a dark green hoodie",
+  "COCUK": "a cheerful six-year-old boy with short black hair wearing a light green t-shirt, khaki shorts and canvas sneakers",
+  "BABA": "a kind father in his late thirties with a thick black mustache and short black hair, wearing a white short-sleeved shirt with rolled sleeves and dark trousers"
+ },
+ "scenes": [
+  {
+   "donem": "s",
+   "prompt": "One man alone: {ADAM} sits on a bench on a windy hill in a modern city park, looking up at a single colorful kite in the sky, nostalgic soft look."
+  },
+  {
+   "donem": "s",
+   "prompt": "Close-up of a kite string reel and a long kite tail made of tied paper strips lying on the grass, gentle wind."
+  },
+  {
+   "donem": "g",
+   "prompt": "A 1990s Turkish apartment balcony on a sunny summer day, {BABA} and {COCUK} sit on the floor building a kite from thin wooden sticks, blank newspaper sheets and string, a small pot of glue, geranium pots around."
+  },
+  {
+   "donem": "g",
+   "prompt": "{COCUK} ties colorful paper strips to the tail of a homemade kite with a big concentrated smile, {BABA} holds the frame, warm sunlight on the balcony."
+  },
+  {
+   "donem": "g",
+   "prompt": "An open grassy hill on the edge of a 1990s Turkish town on a windy sunny day, {BABA} runs holding the string while {COCUK} lets go of the homemade kite, both laughing, blue sky with white clouds."
+  },
+  {
+   "donem": "g",
+   "prompt": "{COCUK} holds the kite string reel with both hands looking up at the homemade kite high in the bright blue sky, {BABA} kneels behind him helping, wind blowing their hair, pure joy."
+  },
+  {
+   "donem": "g",
+   "prompt": "{BABA} and {COCUK} lie on the grass side by side looking up at the kite tied to a stone, golden late afternoon light, peaceful."
+  },
+  {
+   "donem": "s",
+   "prompt": "One man alone: {ADAM} stands on the windy hill holding a simple kite string, a small kite flying high in the blue sky, he looks up with a gentle smile. The lower third of the frame stays simple and uncluttered."
+  }
+ ]
+}

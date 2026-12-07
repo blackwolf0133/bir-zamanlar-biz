@@ -1,0 +1,58 @@
+{
+ "id": "013",
+ "duzen": "org",
+ "title": "İlk bisiklet",
+ "mevsim": "yaz",
+ "seed": 7213,
+ "baslik": [
+  "Babam arkadan tutuyordu,",
+  "bıraktığını fark etmedim..."
+ ],
+ "caption": "Bisiklete binmeyi sana kim öğretti? Arkadan tuttuğunu sandığın biri var mıydı? 🚲\n\nSeninle birlikte özleyecek arkadaşına gönder 🤍",
+ "hashtags": [
+  "#nostalji",
+  "#bisiklet",
+  "#baba",
+  "#çocukluk",
+  "#birzamanlarbiz"
+ ],
+ "characters": {
+  "ADAM": "a tired man in his mid thirties with short messy dark brown hair, light stubble and a dark green hoodie",
+  "COCUK": "a cheerful six-year-old boy with short black hair wearing a red and white striped t-shirt, navy blue shorts and white sneakers",
+  "BABA": "a kind father in his late thirties with a thick black mustache and short black hair, wearing a light blue short-sleeved shirt and grey trousers"
+ },
+ "scenes": [
+  {
+   "donem": "s",
+   "prompt": "One man alone: {ADAM} stands in a modern city park on a summer evening, watching from a distance as children ride bicycles on a path, nostalgic soft look."
+  },
+  {
+   "donem": "s",
+   "prompt": "Close-up of a small red child's bicycle with training wheels removed, leaning against a park bench, warm evening light."
+  },
+  {
+   "donem": "g",
+   "prompt": "A sunny 1990s Turkish neighborhood street lined with low apartment buildings and plane trees, {BABA} holds the back of the seat of a small red bicycle while {COCUK} sits on it gripping the handlebars, nervous and excited."
+  },
+  {
+   "donem": "g",
+   "prompt": "{COCUK} pedals the small red bicycle along the quiet street, {BABA} running behind with one hand on the seat, both smiling, warm afternoon light."
+  },
+  {
+   "donem": "g",
+   "prompt": "{BABA} stands still in the middle of the street with his hands open and a proud smile, while {COCUK} rides alone ahead on the red bicycle without knowing, golden light."
+  },
+  {
+   "donem": "g",
+   "prompt": "{COCUK} looks back over his shoulder in surprise, realizes he is riding alone and laughs with pure joy, wind in his hair, sunny neighborhood street."
+  },
+  {
+   "donem": "g",
+   "prompt": "{BABA} hugs {COCUK} beside the red bicycle on the sidewalk, the boy has a small scraped knee and a giant smile, golden sunset light."
+  },
+  {
+   "donem": "s",
+   "prompt": "Evening, one man alone: {ADAM} rides a rented bicycle slowly along a modern seaside path, he lifts one hand from the handlebar for a moment and smiles gently. The lower third of the frame stays simple and uncluttered."
+  }
+ ]
+}

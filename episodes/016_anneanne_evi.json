@@ -1,0 +1,58 @@
+{
+ "id": "016",
+ "duzen": "piyano",
+ "title": "Anneannemin evinde uyumak",
+ "mevsim": "kis",
+ "seed": 1516,
+ "baslik": [
+  "Anneannemin yorganı",
+  "dünyanın en sıcak yeriydi..."
+ ],
+ "caption": "Anneannende kaldığın geceler... Senin de en sevdiğin masalı var mıydı? 🌙\n\nSeninle birlikte özleyecek arkadaşına gönder 🤍",
+ "hashtags": [
+  "#nostalji",
+  "#anneanne",
+  "#yorgan",
+  "#çocukluk",
+  "#birzamanlarbiz"
+ ],
+ "characters": {
+  "KADIN": "a woman in her early thirties with long wavy dark brown hair, a mustard yellow knitted sweater and jeans",
+  "KIZ": "a cheerful six-year-old girl with two black braided pigtails wearing a pale pink flannel nightgown with small flowers and knitted wool socks",
+  "NINE": "a sweet chubby grandmother in her seventies with a white headscarf tied under the chin, a long floral skirt and a knitted vest"
+ },
+ "scenes": [
+  {
+   "donem": "s",
+   "prompt": "Winter night, one woman alone: {KADIN} lies in a modern bed under a thin grey duvet, unable to sleep, the cold blue glow of the city through the window, nostalgic look."
+  },
+  {
+   "donem": "s",
+   "prompt": "Close-up of an old hand-stitched patchwork wool quilt folded at the foot of her bed, soft warm light on its colorful patterns."
+  },
+  {
+   "donem": "g",
+   "prompt": "A cozy 1990s Turkish grandmother's house in winter, {NINE} lays out a thick floor mattress and a heavy colorful quilt on a kilim, {KIZ} jumps onto it laughing, a cast-iron wood stove glowing, lace curtains, snow outside."
+  },
+  {
+   "donem": "g",
+   "prompt": "{NINE} warms her hands near the cast-iron stove and then rubs the cold feet of {KIZ} under the quilt, both laughing, warm orange glow."
+  },
+  {
+   "donem": "g",
+   "prompt": "{KIZ} snuggles under the heavy colorful quilt beside {NINE}, who tells a story with gentle hand gestures, a small lamp with a lace shade, cozy night."
+  },
+  {
+   "donem": "g",
+   "prompt": "{NINE} brings {KIZ} a glass of warm milk with honey on a small tray, the girl holds it with both hands under the quilt, steam rising, warm dim light."
+  },
+  {
+   "donem": "g",
+   "prompt": "{KIZ} sleeps peacefully under the heavy quilt holding the hand of {NINE}, who dozes beside her, the stove glowing softly, snowflakes on the window."
+  },
+  {
+   "donem": "s",
+   "prompt": "Night, one woman alone: {KADIN} pulls the old patchwork quilt over herself in her modern bedroom, closes her eyes with a gentle smile, warm soft light. The lower third of the frame stays simple and uncluttered."
+  }
+ ]
+}

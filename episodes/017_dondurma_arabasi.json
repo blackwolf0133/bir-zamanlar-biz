@@ -1,0 +1,59 @@
+{
+ "id": "017",
+ "duzen": "org",
+ "title": "Dondurma arabası",
+ "mevsim": "yaz",
+ "seed": 2617,
+ "baslik": [
+  "Dondurmacının zil sesi",
+  "tüm mahalleyi koştururdu..."
+ ],
+ "caption": "Dondurmacının zilini duyunca sen de koşar mıydın? En sevdiğin hangisiydi? 🍦\n\nSeninle birlikte özleyecek arkadaşına gönder 🤍",
+ "hashtags": [
+  "#nostalji",
+  "#dondurma",
+  "#yaz",
+  "#mahalle",
+  "#birzamanlarbiz"
+ ],
+ "characters": {
+  "ADAM": "a tired man in his mid thirties with short messy dark brown hair, light stubble and a dark green hoodie",
+  "COCUK": "a cheerful six-year-old boy with short black hair wearing a sky blue t-shirt, white shorts and sandals",
+  "DEDE": "a cheerful thin grandfather in his seventies with a white mustache, a flat cap and a light grey short-sleeved shirt",
+  "DONDURMACI": "a jolly ice cream seller in his forties with a black mustache, a white cap and a white apron"
+ },
+ "scenes": [
+  {
+   "donem": "s",
+   "prompt": "Hot summer afternoon, one man alone: {ADAM} walks through a busy modern city square, he hears a small bell and turns toward a little old-fashioned ice cream cart in the distance, nostalgic look."
+  },
+  {
+   "donem": "s",
+   "prompt": "Close-up of a small brass hand bell hanging on a white wooden ice cream cart, bright summer sunlight."
+  },
+  {
+   "donem": "g",
+   "prompt": "A sunny 1990s Turkish neighborhood street with low apartment buildings, balconies and plane trees, {DONDURMACI} pushes a white wooden ice cream cart and rings a small brass bell, {COCUK} looks out from a ground floor window with excited eyes."
+  },
+  {
+   "donem": "g",
+   "prompt": "{COCUK} runs to {DEDE} who sits on a wooden chair in front of the apartment door, tugging his sleeve and pointing toward the ice cream cart, {DEDE} laughs and reaches into his pocket for coins, warm sunny afternoon."
+  },
+  {
+   "donem": "g",
+   "prompt": "{DONDURMACI} fills a cone with scoops of pink and white ice cream from his white cart, {COCUK} stands on tiptoes holding coins with a huge smile, sunny street."
+  },
+  {
+   "donem": "g",
+   "prompt": "{COCUK} licks a big ice cream cone happily, ice cream dripping on his fingers and chin, sitting next to {DEDE} on the apartment steps, golden afternoon light."
+  },
+  {
+   "donem": "g",
+   "prompt": "{DEDE} wipes the chin of {COCUK} with a handkerchief, both laughing, the empty cone in the boy's hand, warm golden sunset over the neighborhood."
+  },
+  {
+   "donem": "s",
+   "prompt": "One man alone: {ADAM} sits on a bench in the modern city square holding an ice cream cone, a drop melting on his finger, he smiles gently. The lower third of the frame stays simple and uncluttered."
+  }
+ ]
+}

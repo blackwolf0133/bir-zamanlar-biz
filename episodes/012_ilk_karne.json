@@ -1,0 +1,59 @@
+{
+ "id": "012",
+ "duzen": "piyano",
+ "title": "İlk karne günü",
+ "mevsim": "kis",
+ "seed": 6112,
+ "baslik": [
+  "İlk karnemi alınca",
+  "koşa koşa eve gelmiştim..."
+ ],
+ "caption": "İlk karneni aldığın günü hatırlıyor musun? Hediyen ne olmuştu? 📒\n\nSeninle birlikte özleyecek arkadaşına gönder 🤍",
+ "hashtags": [
+  "#nostalji",
+  "#karne",
+  "#okul",
+  "#çocukluk",
+  "#birzamanlarbiz"
+ ],
+ "characters": {
+  "KADIN": "a woman in her early thirties with long wavy dark brown hair, a mustard yellow knitted sweater and jeans",
+  "KIZ": "a cheerful six-year-old girl with two black braided pigtails wearing a black school pinafore dress over a white blouse with a big white collar, a red hair ribbon and a red winter coat",
+  "ANNE": "a warm smiling mother in her thirties with dark hair in a loose bun, wearing a beige knitted cardigan and a floral apron",
+  "BABA": "a kind father in his late thirties with a thick black mustache and short black hair, wearing a brown sweater vest over a checked shirt"
+ },
+ "scenes": [
+  {
+   "donem": "s",
+   "prompt": "One woman alone: {KADIN} sits at a modern office desk in winter, looking out at snowy rooftops, a school bus passing in the street below, nostalgic look."
+  },
+  {
+   "donem": "s",
+   "prompt": "Close-up of {KADIN} holding a small old folded cardboard report card with yellowed edges, her fingers gently touching it, soft light."
+  },
+  {
+   "donem": "g",
+   "prompt": "A 1990s Turkish primary school classroom in winter with wooden desks and a cast-iron stove, {KIZ} stands at the front holding a folded report card against her chest with a huge proud smile, snow outside the window."
+  },
+  {
+   "donem": "g",
+   "prompt": "{KIZ} runs happily through a snowy 1990s neighborhood street in her red coat, holding the report card high, snowflakes falling, low apartment buildings with balconies."
+  },
+  {
+   "donem": "g",
+   "prompt": "In the doorway of a cozy 1990s apartment, {ANNE} kneels and hugs {KIZ} tightly, the report card in the girl's hand, warm hallway light, a lace doily on a small shoe cabinet."
+  },
+  {
+   "donem": "g",
+   "prompt": "A cozy 1990s Turkish living room with a patterned kilim and lace curtains, {BABA} sits on a floral sofa reading the report card with proud wide eyes while {KIZ} waits beside him, {ANNE} smiles from behind, warm lamp light."
+  },
+  {
+   "donem": "g",
+   "prompt": "{BABA} gives {KIZ} a small wrapped present box with a ribbon, the girl jumps with joy, {ANNE} claps, tulip-shaped tea glasses on the coffee table, warm cozy evening."
+  },
+  {
+   "donem": "s",
+   "prompt": "Evening, one woman alone: {KADIN} sits on her modern sofa and places the old report card into a small keepsake box, a gentle smile, warm lamp light. The lower third of the frame stays simple and uncluttered."
+  }
+ ]
+}

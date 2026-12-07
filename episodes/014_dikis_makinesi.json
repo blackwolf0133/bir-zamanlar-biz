@@ -1,0 +1,58 @@
+{
+ "id": "014",
+ "duzen": "gitar",
+ "title": "Annemin dikiş makinesi",
+ "mevsim": "kis",
+ "seed": 8314,
+ "baslik": [
+  "Annemin dikiş makinesi",
+  "en güzel elbiseyi dikerdi..."
+ ],
+ "caption": "Annen sana elbise diker miydi? O makinenin sesini hâlâ duyar gibiyiz 🧵\n\nSeninle birlikte özleyecek arkadaşına gönder 🤍",
+ "hashtags": [
+  "#nostalji",
+  "#dikişmakinesi",
+  "#anne",
+  "#90lar",
+  "#birzamanlarbiz"
+ ],
+ "characters": {
+  "KADIN": "a woman in her early thirties with long wavy dark brown hair, a mustard yellow knitted sweater and jeans",
+  "KIZ": "a cheerful six-year-old girl with two black braided pigtails wearing a white knitted sweater and a grey wool skirt, later a new red velvet dress with a white lace collar",
+  "ANNE": "a warm smiling mother in her thirties with dark hair in a loose bun, wearing a beige knitted cardigan and a long brown skirt"
+ },
+ "scenes": [
+  {
+   "donem": "s",
+   "prompt": "One woman alone: {KADIN} walks past a small tailor's shop window on a cold winter evening, she stops and looks at an old black sewing machine on display, nostalgic look."
+  },
+  {
+   "donem": "s",
+   "prompt": "Close-up of an old black cast-iron sewing machine with gold decorations, a spool of red thread and a needle, soft warm light."
+  },
+  {
+   "donem": "g",
+   "prompt": "A cozy 1990s Turkish living room in winter, {ANNE} sits at an old black sewing machine on a wooden table sewing red velvet fabric, {KIZ} watches closely beside her with wide eyes, a cast-iron stove glowing, snow outside the lace curtains."
+  },
+  {
+   "donem": "g",
+   "prompt": "{ANNE} measures {KIZ} with a yellow tailor's measuring tape around her waist, the girl stands on a small stool giggling, pins in a pincushion, warm lamp light."
+  },
+  {
+   "donem": "g",
+   "prompt": "Close-up of {KIZ} holding a spool of red thread and handing it to {ANNE}, fabric scraps on the kilim floor, cozy warm light."
+  },
+  {
+   "donem": "g",
+   "prompt": "{KIZ} twirls happily in the new red velvet dress with a white lace collar in the middle of the 1990s living room, {ANNE} sits by the sewing machine clapping with a proud smile, warm golden light."
+  },
+  {
+   "donem": "g",
+   "prompt": "{ANNE} and {KIZ} sit together on a floral sofa, the girl in her new red dress leaning on her mother's shoulder, tulip-shaped tea glasses on the coffee table, snow falling outside, cozy evening."
+  },
+  {
+   "donem": "s",
+   "prompt": "Evening, one woman alone: {KADIN} sits at her modern apartment table sewing a loose button back onto a coat by hand with red thread, a gentle smile, warm lamp light. The lower third of the frame stays simple and uncluttered."
+  }
+ ]
+}

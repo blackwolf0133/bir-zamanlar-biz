@@ -1,0 +1,58 @@
+{
+ "id": "011",
+ "duzen": "gitar",
+ "title": "Toprakta misket",
+ "mevsim": "yaz",
+ "seed": 5011,
+ "baslik": [
+  "Ceplerimiz misket doluydu,",
+  "dizlerimiz toprak..."
+ ],
+ "caption": "En sevdiğin misket hangisiydi? Bizimki hep o mavi camlı olandı 🔵\n\nSeninle birlikte özleyecek arkadaşına gönder 🤍",
+ "hashtags": [
+  "#nostalji",
+  "#misket",
+  "#mahalle",
+  "#90lar",
+  "#birzamanlarbiz"
+ ],
+ "characters": {
+  "ADAM": "a tired man in his mid thirties with short messy dark brown hair, light stubble and a dark green hoodie",
+  "COCUK": "a cheerful six-year-old boy with short black hair wearing an orange t-shirt, dusty knee-length brown shorts and worn sneakers",
+  "ARKADAS": "a cheerful six-year-old boy with a curly brown mop of hair wearing a white tank top and blue shorts"
+ },
+ "scenes": [
+  {
+   "donem": "s",
+   "prompt": "One man alone: {ADAM} cleans out an old cardboard box in a modern apartment storage room, dim light, he finds a small cloth pouch and stops, nostalgic look."
+  },
+  {
+   "donem": "s",
+   "prompt": "Close-up of the open palm of {ADAM} holding three colorful glass marbles with swirls inside, one deep blue, soft light catching the glass."
+  },
+  {
+   "donem": "g",
+   "prompt": "A sunny 1990s Turkish neighborhood with low apartment buildings and balconies with laundry, two boys, {COCUK} and {ARKADAS}, kneel on a dusty dirt patch drawing a circle in the ground with a stick, glass marbles scattered, warm afternoon light."
+  },
+  {
+   "donem": "g",
+   "prompt": "Close-up of {COCUK} kneeling with one eye closed, aiming a glass marble with his thumb, deep concentration, dusty hands, a dirt circle with colorful marbles in front of him, golden light."
+  },
+  {
+   "donem": "g",
+   "prompt": "Two boys, {COCUK} jumps up cheering with both arms raised as his marble hits the others, {ARKADAS} laughs holding his head, dust in the air, sunny dirt yard."
+  },
+  {
+   "donem": "g",
+   "prompt": "Two boys, {COCUK} and {ARKADAS}, sit on the steps of an old apartment building counting colorful marbles in their palms, a small cloth pouch between them, warm golden afternoon."
+  },
+  {
+   "donem": "g",
+   "prompt": "Sunset, {COCUK} walks home along a 1990s neighborhood street with his pockets bulging with marbles, dusty knees, holding the cloth pouch proudly, orange sky."
+  },
+  {
+   "donem": "s",
+   "prompt": "One man alone: {ADAM} sits on the floor of his modern living room in the evening and gently flicks a blue glass marble across the wooden floor with his thumb, a soft smile. The lower third of the frame stays simple and uncluttered."
+  }
+ ]
+}
