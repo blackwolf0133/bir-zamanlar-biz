@@ -25,14 +25,17 @@ def secilen_parca(ep):
             if x["dosya"] == p:
                 return x
         return None
-    return liste[int(ep.get("seed", 0)) % len(liste)]
+    # karışık: onaylı parçalar + özgün müziğimiz sırayla (parça azken her video aynı olmasın)
+    havuz = liste + ([None] if len(liste) < 4 else [])
+    return havuz[int(ep.get("seed", 0)) % len(havuz)]
 
 
 def kredi(ep):
     x = secilen_parca(ep)
     if not x:
         return ""
-    return f"🎵 Müzik: {x['sanatci']} – {x['parca']} ({x['lisans']})" + (f" {x['lisans_url']}" if x.get("lisans_url") else "")
+    return (f"🎵 Müzik: \"{x['parca']}\" – {x['sanatci']} ({x.get('kaynak', '')}) · {x['lisans']} {x.get('lisans_url', '')}"
+            " · kısaltılıp sese karıştırılmıştır · Music powered by BreakingCopyright")
 
 
 def yol(x):

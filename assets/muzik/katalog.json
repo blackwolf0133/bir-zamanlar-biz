@@ -1,4 +1,39 @@
 {
- "not": "Sadece lisansı DOĞRULANMIŞ (CC BY / CC BY-SA / CC0) parçalar 'onay': true olur. NC (ticari olmayan) ve 'YouTube Free' parçalar eklenmez.",
- "parcalar": []
+ "not": "Sadece lisansı DOĞRULANMIŞ (CC BY / CC BY-SA / CC0) parçalar 'onay': true olur. NC (ticari olmayan) ve 'YouTube Free' parçalar EKLENMEZ (Instagram'da geçerli değil).",
+ "parcalar": [
+  {
+   "dosya": "the_piano_says_icicles.mp3",
+   "parca": "Icicles",
+   "sanatci": "The Piano Says",
+   "lisans": "CC BY 3.0",
+   "lisans_url": "https://creativecommons.org/licenses/by/3.0",
+   "kaynak": "https://soundcloud.com/thepianosays",
+   "dogrulama": "https://breakingcopyright.com/tr/song/the-piano-says-icicles (7 Aralık 2026)",
+   "onay": true
+  }
+ ],
+ "reddedilen": [
+  {
+   "parca": "KENER - Let You Go",
+   "neden": "YouTube Free: yalnız YouTube"
+  },
+  {
+   "parca": "Tomh. - Go",
+   "neden": "YouTube Free"
+  },
+  {
+   "parca": "Miguel Johnson - A Better Future",
+   "neden": "YouTube Free"
+  }
+ ],
+ "bekleyen": [
+  {
+   "parca": "Keys Of Moon - Illusions",
+   "neden": "CC BY 3.0 doğrulandı, dosya bekleniyor"
+  },
+  {
+   "parca": "Josh Lippi & The Overtimers - St. Francis",
+   "neden": "lisans sayfası açılamadı"
+  }
+ ]
 }
