@@ -183,7 +183,15 @@ def search_audio(query=None, audio_type="music", token=None, user_id=None):
     p = {"audio_type": audio_type, "user_id": user_id, "access_token": token}
     if query:
         p["search_query"] = query
-    return _request("GET", f"https://graph.facebook.com/{API_VERSION}/ig_audio", p).get("data", [])
+    r = _request("GET", f"https://graph.facebook.com/{API_VERSION}/ig_audio", p)
+    if os.environ.get("SES_HAM") == "1":
+        print("HAM:", json.dumps(r, ensure_ascii=False)[:1500], flush=True)
+    if isinstance(r, list):
+        return r
+    for k in ("data", "audio_assets", "audios", "results"):
+        if isinstance(r.get(k), list):
+            return r[k]
+    return []
 
 
 def publish_reel(video_path=None, video_url=None, caption="", mode=None,

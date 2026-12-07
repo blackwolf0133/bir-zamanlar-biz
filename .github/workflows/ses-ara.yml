@@ -26,4 +26,5 @@ jobs:
           IG_KIMLIK: "17841469240742351"
           SORGULAR: ${{ inputs.sorgular }}
           AUDIO_TYPE: ${{ inputs.tip }}
+          SES_HAM: "1"
         run: python tools/ses_ara.py
