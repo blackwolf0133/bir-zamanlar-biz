@@ -188,7 +188,7 @@ def search_audio(query=None, audio_type="music", token=None, user_id=None):
         print("HAM:", json.dumps(r, ensure_ascii=False)[:1500], flush=True)
     if isinstance(r, list):
         return r
-    for k in ("data", "audio_assets", "audios", "results"):
+    for k in ("audio", "data", "audio_assets", "audios", "results"):
         if isinstance(r.get(k), list):
             return r[k]
     return []
