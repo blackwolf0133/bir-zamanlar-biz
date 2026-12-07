@@ -2,27 +2,47 @@
  "aktif": true,
  "audio_volume": 100,
  "video_volume": 0,
- "not": "Instagram müzik kütüphanesi (Audio API, Facebook ile giriş). Sesler anı numarasına göre sırayla eklenir; video_volume=0 -> kendi müziğimiz kısılır. Ses eklenemezse robot kendi müziğiyle paylaşır. Yeni ses bulmak: 'Ses ara' iş akışı.",
+ "not": "Sesler paylaşım sırasına göre (state/posted.json kayıt sayısı) dönüşümlü kullanılır; yeni sesler listenin sonuna eklenir.",
  "sesler": [
   {
    "audio_id": "26724397020506375",
    "title": "Barış Manço - Unutamadım",
-   "artist": "_kafamusic (orijinal ses)"
+   "artist": "orijinal ses"
   },
   {
    "audio_id": "25358518377156674",
    "title": "Volkan Sönmez - Düş Bitti",
-   "artist": "ka_lem_den_siire (orijinal ses)"
+   "artist": "orijinal ses"
   },
   {
    "audio_id": "26170504225923162",
    "title": "Canım Kardeşim Film Müziği",
-   "artist": "2na.cakir (orijinal ses)"
+   "artist": "orijinal ses"
   },
   {
-   "audio_id": "27519679664298391",
-   "title": "Canım Kardeşim - Yanflüt",
-   "artist": "muratbilicann (orijinal ses)"
+   "audio_id": "738981607538926",
+   "title": "kullanıcı seçimi 1",
+   "artist": ""
+  },
+  {
+   "audio_id": "1213590910366858",
+   "title": "kullanıcı seçimi 2",
+   "artist": ""
+  },
+  {
+   "audio_id": "2312065572206128",
+   "title": "kullanıcı seçimi 3",
+   "artist": ""
+  },
+  {
+   "audio_id": "1847164678775115",
+   "title": "kullanıcı seçimi 4",
+   "artist": ""
+  },
+  {
+   "audio_id": "291506161417829",
+   "title": "kullanıcı seçimi 5",
+   "artist": ""
   }
  ],
  "kullanici_listesi_bulunamayan": [
@@ -31,5 +51,6 @@
   "Artwalk - Bleak Piano",
   "Cahit Berkay - Öğretmen",
   "Moğollar - Bu Nasıl Dünya"
- ]
+ ],
+ "sira_baslangic": 1
 }

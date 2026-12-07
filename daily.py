@@ -198,7 +198,8 @@ def ig_ses_sec(ep):
     if ep.get("ig_ses"):
         sec = next((x for x in sesler if str(x["audio_id"]) == str(ep["ig_ses"])), {"audio_id": ep["ig_ses"], "title": "?"})
     elif sesler:
-        sec = sesler[int(ep["id"]) % len(sesler)]
+        n = len(load_state()["posted"]) - int(k.get("sira_baslangic", 0))
+        sec = sesler[max(0, n) % len(sesler)]
     if not sec:
         return None
     return {"audio_id": str(sec["audio_id"]), "audio_volume": int(k.get("audio_volume", 100)),
