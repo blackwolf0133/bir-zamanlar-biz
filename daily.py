@@ -226,6 +226,12 @@ def paylas_tekrarli(publisher, video_path, video_url, caption, deneme=4, audio=N
                 path = guvenli
                 url = g_url if (g_url and n != 2) else None
         try:
+            if audio:
+                # 8 Aralık: 003 ilk denemede 2207082 aldı, ikinci deneme yüklemeli (resumable) yolla geçti ve Instagram müziği
+                # eklenmedi (video sessiz çıktı). Müzik yalnız klasik yolda (video_url) güvenle uygulanıyor; bu yüzden müzikli
+                # paylaşımlarda tüm denemeler klasik yoldan gider (1-2. denemede asıl video adresi, 0 ve 3'te yeniden kodlanmış).
+                u = g_url if (n in (0, 3) and g_url) else video_url
+                return publisher.publish_reel(video_path=None, video_url=u, caption=caption, klasik=True, audio=audio)
             if n in (0, 3) and g_url:
                 # Önce klasik yol: yeniden kodlanmış videoyu Meta adresten indirsin (15 Kasım testinde tek çalışan yol)
                 return publisher.publish_reel(video_path=None, video_url=g_url, caption=caption, klasik=True, audio=audio)
