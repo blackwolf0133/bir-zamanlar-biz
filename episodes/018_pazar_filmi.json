@@ -1,0 +1,59 @@
+{
+ "id": "018",
+ "duzen": "piyano",
+ "title": "Pazar akşamı ailece film",
+ "mevsim": "kis",
+ "seed": 3718,
+ "baslik": [
+  "Pazar akşamları",
+  "ailece film izlerdik..."
+ ],
+ "caption": "Pazar akşamı ailece film izlerken kimin kucağında uyuyakalırdın? 📺\n\nSeninle birlikte özleyecek arkadaşına gönder 🤍",
+ "hashtags": [
+  "#nostalji",
+  "#pazarakşamı",
+  "#aile",
+  "#90lar",
+  "#birzamanlarbiz"
+ ],
+ "characters": {
+  "KADIN": "a woman in her early thirties with long wavy dark brown hair, a mustard yellow knitted sweater and jeans",
+  "KIZ": "a cheerful six-year-old girl with two black braided pigtails wearing a lilac fleece pajama set with small white stars and thick knitted socks",
+  "ANNE": "a warm smiling mother in her thirties with dark hair in a loose bun, wearing a beige knitted cardigan",
+  "BABA": "a kind father in his late thirties with a thick black mustache and short black hair, wearing a navy wool sweater"
+ },
+ "scenes": [
+  {
+   "donem": "s",
+   "prompt": "Winter Sunday evening, one woman alone: {KADIN} sits on a modern grey sofa scrolling endlessly through a streaming menu on a big flat screen television, a cold blue glow on her face, an empty room, nostalgic look."
+  },
+  {
+   "donem": "s",
+   "prompt": "Close-up of an old hand-crocheted wool blanket with colorful squares folded on the arm of her modern sofa, soft lamp light."
+  },
+  {
+   "donem": "g",
+   "prompt": "Sunday evening in a cozy 1990s Turkish living room, three people: {ANNE} carries a tray of thin tulip-shaped glasses of tea and a bowl of roasted sunflower seeds, {BABA} adjusts the antenna on top of an old bulky tube television with a lace cover, {KIZ} claps happily on the floral sofa, a kilim on the floor."
+  },
+  {
+   "donem": "g",
+   "prompt": "Three people: {BABA}, {ANNE} and {KIZ} sit close together on a floral sofa under one crocheted wool blanket, watching the glowing tube television, warm lamp light, a black cast-iron wood stove glowing in the corner, snow on the window."
+  },
+  {
+   "donem": "g",
+   "prompt": "{KIZ} laughs out loud at the television, holding a handful of sunflower seeds, {BABA} laughs beside her and cracks seeds, two people on the sofa, warm colorful glow of the screen on their faces."
+  },
+  {
+   "donem": "g",
+   "prompt": "Three people: {KIZ} has fallen asleep with her head on the lap of {ANNE}, {ANNE} gently strokes her braided hair while {BABA} watches the television, dim warm light, empty tea glasses on the coffee table with a lace doily."
+  },
+  {
+   "donem": "g",
+   "prompt": "Two people: {BABA} carries the sleeping {KIZ} in his arms down a dim 1990s apartment hallway toward her bedroom, she holds a corner of the crocheted blanket, soft warm light from the living room door."
+  },
+  {
+   "donem": "s",
+   "prompt": "Night, one woman alone: {KADIN} turns off the big flat screen, wraps herself in the old crocheted blanket on her modern sofa and cracks a sunflower seed, a gentle smile, warm soft lamp light. The lower third of the frame stays simple and uncluttered."
+  }
+ ]
+}

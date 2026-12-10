@@ -1,0 +1,59 @@
+{
+ "id": "021",
+ "duzen": "org",
+ "title": "Saklambaç",
+ "mevsim": "yaz",
+ "seed": 6021,
+ "baslik": [
+  "Saklambaçta en iyi yer",
+  "hep bizim yerimizdi..."
+ ],
+ "caption": "Saklambaçta senin gizli yerin neresiydi? Hiç bulunamadığın oldu mu? 🙈\n\nSeninle birlikte özleyecek arkadaşına gönder 🤍",
+ "hashtags": [
+  "#nostalji",
+  "#saklambaç",
+  "#mahalle",
+  "#90lar",
+  "#birzamanlarbiz"
+ ],
+ "characters": {
+  "ADAM": "a tired man in his mid thirties with short messy dark brown hair, light stubble and a dark green hoodie",
+  "COCUK": "a cheerful six-year-old boy with short black hair wearing an orange t-shirt, denim shorts and worn white sneakers",
+  "ARKADAS": "a cheerful six-year-old boy with curly brown hair wearing a green striped t-shirt and grey shorts",
+  "ANNE": "a warm smiling mother in her thirties with dark hair in a loose bun, wearing a floral house dress and an apron"
+ },
+ "scenes": [
+  {
+   "donem": "s",
+   "prompt": "Summer evening, one man alone: {ADAM} walks through a quiet modern residential complex with neat empty playgrounds, he stops beside a big old plane tree and touches its trunk, nostalgic look."
+  },
+  {
+   "donem": "s",
+   "prompt": "Close-up of the hand of {ADAM} on the rough bark of an old plane tree, warm golden evening light."
+  },
+  {
+   "donem": "g",
+   "prompt": "A sunny 1990s Turkish neighborhood back street with low apartment buildings, a big plane tree and an old wooden handcart, two children: {ARKADAS} leans against the tree covering his eyes counting, {COCUK} tiptoes away laughing silently, golden afternoon light."
+  },
+  {
+   "donem": "g",
+   "prompt": "{COCUK} hides crouched behind a stack of wooden fruit crates near an apartment entrance, holding his breath with a hand over his mouth, eyes sparkling with excitement, one child, warm light."
+  },
+  {
+   "donem": "g",
+   "prompt": "Two children: {ARKADAS} searches around the old handcart looking the wrong way, while {COCUK} peeks out from behind the crates grinning, sunny 1990s back street."
+  },
+  {
+   "donem": "g",
+   "prompt": "{COCUK} sprints toward the big plane tree and slaps the trunk with his hand, shouting with joy, {ARKADAS} runs behind him laughing, two children, dust in golden sunset light."
+  },
+  {
+   "donem": "g",
+   "prompt": "Two people: {ANNE} leans out of a ground floor window and hands a glass of cold lemonade to {COCUK}, who is sweaty and happy, sunset light, laundry lines between the balconies."
+  },
+  {
+   "donem": "s",
+   "prompt": "Evening, one man alone: {ADAM} leans against the old plane tree, covers his eyes with his forearm for a moment like counting, then lowers it with a soft smile, golden light. The lower third of the frame stays simple and uncluttered."
+  }
+ ]
+}

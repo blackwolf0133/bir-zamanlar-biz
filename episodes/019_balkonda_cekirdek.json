@@ -1,0 +1,59 @@
+{
+ "id": "019",
+ "duzen": "baglama",
+ "title": "Yaz akşamı balkonda",
+ "mevsim": "yaz",
+ "seed": 4819,
+ "baslik": [
+  "Yaz akşamları balkonda",
+  "çekirdek çitlerdik..."
+ ],
+ "caption": "Yaz akşamı balkonda çay, çekirdek, karpuz... Sizin balkon da kalabalık mıydı? 🌙\n\nSeninle birlikte özleyecek arkadaşına gönder 🤍",
+ "hashtags": [
+  "#nostalji",
+  "#balkon",
+  "#yazakşamı",
+  "#çekirdek",
+  "#birzamanlarbiz"
+ ],
+ "characters": {
+  "ADAM": "a tired man in his mid thirties with short messy dark brown hair, light stubble and a dark green hoodie",
+  "COCUK": "a cheerful six-year-old boy with short black hair wearing a white cotton tank top, red shorts and plastic sandals",
+  "ANNE": "a warm smiling mother in her thirties with dark hair in a loose bun, wearing a light floral summer dress",
+  "BABA": "a kind father in his late thirties with a thick black mustache and short black hair, wearing a white short-sleeved cotton shirt"
+ },
+ "scenes": [
+  {
+   "donem": "s",
+   "prompt": "Warm summer night, one man alone: {ADAM} steps out onto a small empty glass balcony of a modern high-rise apartment, holding his phone, the city lights below, a quiet nostalgic look."
+  },
+  {
+   "donem": "s",
+   "prompt": "Close-up of a small bowl of roasted sunflower seeds on a modern balcony railing, warm city lights blurred behind."
+  },
+  {
+   "donem": "g",
+   "prompt": "Summer dusk on a narrow 1990s Turkish apartment balcony with geranium pots and a laundry line, three people: {ANNE} carries out a round metal tray with thin tulip-shaped tea glasses, {BABA} sets up small folding wooden stools, {COCUK} carries a plate of sliced watermelon, pink sky."
+  },
+  {
+   "donem": "g",
+   "prompt": "Three people: {BABA}, {ANNE} and {COCUK} sit on low stools on the small balcony cracking sunflower seeds, a pile of shells on a plate, neighbors' lit balconies across the street, warm summer evening."
+  },
+  {
+   "donem": "g",
+   "prompt": "{COCUK} tries to crack a sunflower seed with his teeth like {BABA}, {BABA} shows him how and laughs, two people on the balcony, a bare light bulb glowing, moths around it."
+  },
+  {
+   "donem": "g",
+   "prompt": "{COCUK} leans on the balcony railing and waves to two neighborhood kids on the balcony across the narrow street, everyone smiling, warm yellow window lights, a deep blue summer night sky."
+  },
+  {
+   "donem": "g",
+   "prompt": "Three people: {COCUK} falls asleep on a thin floor mattress on the balcony, {ANNE} covers him with a light cotton sheet and {BABA} watches smiling, a starry summer sky, a small electric fan beside them."
+  },
+  {
+   "donem": "s",
+   "prompt": "Night, one man alone: {ADAM} sits on a small folding stool on his modern balcony, cracking a sunflower seed with his teeth and putting the shell on a little plate, a gentle smile, city lights behind. The lower third of the frame stays simple and uncluttered."
+  }
+ ]
+}

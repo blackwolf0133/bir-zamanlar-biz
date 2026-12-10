@@ -1,0 +1,59 @@
+{
+ "id": "022",
+ "duzen": "piyano",
+ "title": "Kendi sesimizi kasete kaydetmek",
+ "mevsim": "kis",
+ "seed": 7122,
+ "baslik": [
+  "Kendi sesimizi kasete",
+  "kaydedip dinlerdik..."
+ ],
+ "caption": "Sen de teybe kendi sesini kaydedip dinler miydin? Ne söylemiştin? 📼\n\nSeninle birlikte özleyecek arkadaşına gönder 🤍",
+ "hashtags": [
+  "#nostalji",
+  "#kaset",
+  "#teyp",
+  "#çocukluk",
+  "#birzamanlarbiz"
+ ],
+ "characters": {
+  "KADIN": "a woman in her early thirties with long wavy dark brown hair, a mustard yellow knitted sweater and jeans",
+  "KIZ": "a cheerful six-year-old girl with two black braided pigtails wearing a mint green knitted cardigan over a white blouse and a grey wool skirt",
+  "ANNE": "a warm smiling mother in her thirties with dark hair in a loose bun, wearing a burgundy knitted sweater",
+  "BABA": "a kind father in his late thirties with a thick black mustache and short black hair, wearing a brown checked flannel shirt"
+ },
+ "scenes": [
+  {
+   "donem": "s",
+   "prompt": "Winter evening, one woman alone: {KADIN} unpacks an old cardboard box in her modern apartment and finds a small plastic cassette tape with a handwritten paper label, she holds it with a surprised nostalgic smile."
+  },
+  {
+   "donem": "s",
+   "prompt": "Close-up of an old cassette tape held between her fingers, the brown magnetic tape visible, soft warm lamp light."
+  },
+  {
+   "donem": "g",
+   "prompt": "Winter evening in a cozy 1990s Turkish living room, two people: {BABA} puts a blank cassette into a big silver faceless portable tape player on the coffee table with a lace doily, {KIZ} kneels beside it excited, a black cast-iron wood stove glowing, snow on the window."
+  },
+  {
+   "donem": "g",
+   "prompt": "{KIZ} sings proudly into the tape player holding a hairbrush like a microphone, {BABA} presses the record button and holds back a laugh, two people, warm lamp light, a kilim on the floor."
+  },
+  {
+   "donem": "g",
+   "prompt": "Three people: {ANNE} joins and sings along with {KIZ} while {BABA} claps the rhythm, all laughing on the floral sofa around the tape player, thin tulip-shaped tea glasses on the coffee table."
+  },
+  {
+   "donem": "g",
+   "prompt": "{KIZ} listens to her own recorded voice from the tape player with both hands on her cheeks, eyes wide with surprise and joy, {ANNE} and {BABA} laughing behind her, three people, cozy warm light."
+  },
+  {
+   "donem": "g",
+   "prompt": "Two people: {BABA} rewinds the cassette with a pencil turning the spool, {KIZ} watches closely leaning on his shoulder, warm glow of the wood stove."
+  },
+  {
+   "donem": "s",
+   "prompt": "Night, one woman alone: {KADIN} puts the old cassette into a small vintage tape player on her modern shelf, listens with her eyes closed and a gentle smile, warm soft light. The lower third of the frame stays simple and uncluttered."
+  }
+ ]
+}
