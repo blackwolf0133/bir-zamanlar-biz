@@ -1,0 +1,59 @@
+{
+ "id": "027",
+ "duzen": "gitar",
+ "title": "Yazlık sinema",
+ "mevsim": "yaz",
+ "seed": 3627,
+ "baslik": [
+  "Yazlık sinemada film,",
+  "yıldızların altında..."
+ ],
+ "caption": "Mahallende yazlık sinema var mıydı? Tahta sandalyede izlediğin o geceler... 🎬🌙\n\nSeninle birlikte özleyecek arkadaşına gönder 🤍",
+ "hashtags": [
+  "#nostalji",
+  "#yazlıksinema",
+  "#yazgeceleri",
+  "#90lar",
+  "#birzamanlarbiz"
+ ],
+ "characters": {
+  "ADAM": "a tired man in his mid thirties with short messy dark brown hair, light stubble and a dark green hoodie",
+  "COCUK": "a cheerful six-year-old boy with short black hair wearing a white t-shirt with blue stripes, navy shorts and sandals",
+  "BABA": "a kind father in his late thirties with a thick black mustache and short black hair, wearing a light short-sleeved checked shirt",
+  "ANNE": "a warm smiling mother in her thirties with dark hair in a loose bun, wearing a light green summer dress"
+ },
+ "scenes": [
+  {
+   "donem": "s",
+   "prompt": "Summer night, one man alone: {ADAM} sits on his sofa in a small modern apartment watching a film on his phone, tired, the screen light on his face, then he looks out the open window at the stars."
+  },
+  {
+   "donem": "s",
+   "prompt": "Close-up of {ADAM} looking up at a summer night sky through the open window, soft blue light, a nostalgic smile."
+  },
+  {
+   "donem": "g",
+   "prompt": "Summer evening in a 1990s Turkish neighborhood, three people: {BABA}, {ANNE} and {COCUK} walk together toward an open-air cinema garden with a big white screen on a wall, the boy holds his father's hand and skips happily, warm dusk light."
+  },
+  {
+   "donem": "g",
+   "prompt": "An open-air garden cinema at night with rows of wooden folding chairs, three people: {COCUK} sits between {BABA} and {ANNE}, the light of the big screen on their faces, a starry sky above, string lights."
+  },
+  {
+   "donem": "g",
+   "prompt": "Close-up, two people: {BABA} hands {COCUK} a paper cone of warm roasted chickpeas, the boy's eyes shine, light of the big screen flickering, night."
+  },
+  {
+   "donem": "g",
+   "prompt": "Three people: {COCUK} laughs loudly at the film, {BABA} and {ANNE} laugh with him, the beam of the old film projector over their heads, moths flying in the light, warm summer night."
+  },
+  {
+   "donem": "g",
+   "prompt": "Late night, two people: {COCUK} sleeps on the shoulder of {BABA} who carries him home through the quiet neighborhood street, warm street lamp, crickets, starry sky."
+  },
+  {
+   "donem": "s",
+   "prompt": "Summer night, one man alone: {ADAM} sits on his modern apartment balcony and projects a film onto the white wall with a small projector, a bowl of roasted chickpeas beside him, gentle smile, stars above. The lower third of the frame stays simple and uncluttered."
+  }
+ ]
+}

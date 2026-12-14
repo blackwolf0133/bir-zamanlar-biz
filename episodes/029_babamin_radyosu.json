@@ -1,0 +1,59 @@
+{
+ "id": "029",
+ "duzen": "org",
+ "title": "Babamın radyosu",
+ "mevsim": "kis",
+ "seed": 5829,
+ "baslik": [
+  "Babamın eski radyosu",
+  "bütün evi ısıtırdı..."
+ ],
+ "caption": "Kış akşamları sizin evde de radyo açılır mıydı? Hangi sesler aklında kaldı? 📻\n\nSeninle birlikte özleyecek arkadaşına gönder 🤍",
+ "hashtags": [
+  "#nostalji",
+  "#radyo",
+  "#babam",
+  "#kışakşamları",
+  "#birzamanlarbiz"
+ ],
+ "characters": {
+  "ADAM": "a tired man in his mid thirties with short messy dark brown hair, light stubble and a dark green hoodie",
+  "COCUK": "a cheerful six-year-old boy with short black hair wearing striped flannel pajamas and thick grey wool socks",
+  "BABA": "a kind father in his late thirties with a thick black mustache and short black hair, wearing a brown knitted sweater over a checked shirt",
+  "ANNE": "a warm smiling mother in her thirties with dark hair in a loose bun, wearing a burgundy knitted cardigan"
+ },
+ "scenes": [
+  {
+   "donem": "s",
+   "prompt": "Winter night, one man alone: {ADAM} drives his car through a snowy city, he turns the old radio knob on the dashboard and pauses as soft music plays, nostalgic look, street lights."
+  },
+  {
+   "donem": "s",
+   "prompt": "Close-up of his hand slowly turning a radio knob, warm glow of the dashboard lights."
+  },
+  {
+   "donem": "g",
+   "prompt": "Winter evening in a cozy 1990s Turkish living room, two people: {BABA} turns the knob of an old wooden faceless table radio with a long antenna, {COCUK} sits next to him on the sofa watching closely, a black cast-iron wood stove glowing."
+  },
+  {
+   "donem": "g",
+   "prompt": "Two people: {COCUK} stands on the sofa and holds the radio antenna up high in the air while {BABA} laughs and gives a thumbs up, warm lamp light, lace curtains, snow on the window."
+  },
+  {
+   "donem": "g",
+   "prompt": "Three people: {BABA}, {ANNE} and {COCUK} sit around the warm stove listening to the radio, thin tulip-shaped tea glasses on a small tray, the boy leans forward with wide eyes, cozy warm orange light."
+  },
+  {
+   "donem": "g",
+   "prompt": "Two people: {BABA} and {COCUK} dance and sway together to the radio music in the middle of the living room on a kilim, both laughing, warm light."
+  },
+  {
+   "donem": "g",
+   "prompt": "Late evening, two people: {COCUK} has fallen asleep on the lap of {BABA} on the sofa, the radio glowing softly on the side table, {BABA} covers him with a knitted blanket, quiet and warm."
+  },
+  {
+   "donem": "s",
+   "prompt": "Night, one man alone: {ADAM} at home sets a small old wooden radio on his shelf and turns it on, he leans back on the sofa listening with his eyes closed and a gentle smile, warm soft light. The lower third of the frame stays simple and uncluttered."
+  }
+ ]
+}

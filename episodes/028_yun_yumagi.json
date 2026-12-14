@@ -1,0 +1,58 @@
+{
+ "id": "028",
+ "duzen": "baglama",
+ "title": "Nineyle yün sarmak",
+ "mevsim": "kis",
+ "seed": 4728,
+ "baslik": [
+  "Ninem kazak örerdi,",
+  "ben yün yumağı sarardım..."
+ ],
+ "caption": "Ninenin ördüğü kazağı, atkıyı hâlâ saklıyor musun? Sen de kollarında yün tutar mıydın? 🧶\n\nSeninle birlikte özleyecek arkadaşına gönder 🤍",
+ "hashtags": [
+  "#nostalji",
+  "#nine",
+  "#örgü",
+  "#kışgünleri",
+  "#birzamanlarbiz"
+ ],
+ "characters": {
+  "KADIN": "a woman in her early thirties with long wavy dark brown hair, a mustard yellow knitted sweater and jeans",
+  "KIZ": "a cheerful six-year-old girl with two black braided pigtails wearing a white long-sleeved blouse, a brown corduroy pinafore dress and thick red wool socks",
+  "NINE": "a sweet chubby grandmother in her seventies with a white headscarf tied under the chin, a long floral skirt and a knitted vest"
+ },
+ "scenes": [
+  {
+   "donem": "s",
+   "prompt": "Winter evening, one woman alone: {KADIN} walks through a modern shopping mall, she stops and touches a soft red knitted scarf on a display with a nostalgic look, bright cold lights."
+  },
+  {
+   "donem": "s",
+   "prompt": "Close-up of her fingers touching the soft red knitted wool, the knitted pattern clearly visible, warm soft light."
+  },
+  {
+   "donem": "g",
+   "prompt": "Winter evening in a cozy 1990s Turkish living room, two people: {KIZ} sits on a low stool holding a loop of red wool yarn stretched over both arms, {NINE} winds it into a ball, a black cast-iron wood stove glowing, a kilim on the floor."
+  },
+  {
+   "donem": "g",
+   "prompt": "Two people: {NINE} sits on a floral sofa knitting with long needles, {KIZ} sits at her feet playing with a red yarn ball, a lace doily on the side table, thin tulip-shaped tea glasses, snow on the window."
+  },
+  {
+   "donem": "g",
+   "prompt": "Close-up, two people: {NINE} gently teaches {KIZ} how to hold the knitting needles, their hands together over the red wool, warm lamp light."
+  },
+  {
+   "donem": "g",
+   "prompt": "Two people: {NINE} wraps a newly knitted red scarf around the neck of {KIZ}, the girl hugs it with closed eyes and a big smile, warm stove glow."
+  },
+  {
+   "donem": "g",
+   "prompt": "Two people: {KIZ} in her new red scarf runs happily in the snowy 1990s courtyard while {NINE} watches smiling from the doorway, soft snowfall, warm light behind."
+  },
+  {
+   "donem": "s",
+   "prompt": "Night, one woman alone: {KADIN} at home takes an old faded red knitted scarf out of a drawer, wraps it around her neck and smiles softly with her eyes closed, warm lamp light. The lower third of the frame stays simple and uncluttered."
+  }
+ ]
+}

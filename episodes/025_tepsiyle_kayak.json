@@ -1,0 +1,59 @@
+{
+ "id": "025",
+ "duzen": "org",
+ "title": "Tepsiyle kaymak",
+ "mevsim": "kis",
+ "seed": 1425,
+ "baslik": [
+  "Kızağımız yoktu,",
+  "annemin tepsisi vardı..."
+ ],
+ "caption": "Sen de karda tepsiyle, naylonla kaydın mı? Annen kızdı mı? 😄❄️\n\nSeninle birlikte özleyecek arkadaşına gönder 🤍",
+ "hashtags": [
+  "#nostalji",
+  "#kar",
+  "#kızak",
+  "#çocukluk",
+  "#birzamanlarbiz"
+ ],
+ "characters": {
+  "ADAM": "a tired man in his mid thirties with short messy dark brown hair, light stubble and a dark green hoodie",
+  "COCUK": "a cheerful six-year-old boy with short black hair wearing a thick navy blue winter coat, a yellow knitted wool hat, a red scarf and green mittens",
+  "ARKADAS": "a cheerful six-year-old boy with curly brown hair wearing a brown winter coat and a grey knitted hat",
+  "ANNE": "a warm smiling mother in her thirties with dark hair in a loose bun, wearing a beige knitted cardigan"
+ },
+ "scenes": [
+  {
+   "donem": "s",
+   "prompt": "Snowy winter afternoon, one man alone: {ADAM} walks through a modern city park with his laptop bag, he stops at the top of a snowy slope and looks at it with a nostalgic smile, soft falling snow."
+  },
+  {
+   "donem": "s",
+   "prompt": "Close-up of {ADAM} looking down at a smooth snowy slope, his breath steaming in the cold air, a small smile."
+  },
+  {
+   "donem": "g",
+   "prompt": "A cozy 1990s Turkish kitchen in winter, one boy alone: {COCUK} quietly takes a big round metal baking tray from the kitchen cupboard with a mischievous grin, snow falling outside the window, lace curtains."
+  },
+  {
+   "donem": "g",
+   "prompt": "A snowy hill next to 1990s low apartment buildings, two boys: {COCUK} sits on the big round metal tray and {ARKADAS} pushes him down the slope, snow flying, both laughing, bright winter day."
+  },
+  {
+   "donem": "g",
+   "prompt": "Two boys: {COCUK} and {ARKADAS} slide down the snowy slope together on the round metal tray, spinning, mouths open with joy, rosy cheeks, snow spraying."
+  },
+  {
+   "donem": "g",
+   "prompt": "Two boys: {COCUK} and {ARKADAS} lie in the deep snow at the bottom of the slope laughing, the dented metal tray beside them, snowflakes falling."
+  },
+  {
+   "donem": "g",
+   "prompt": "Two people: {COCUK} with red cheeks and snowy clothes shyly holds out the dented metal tray to {ANNE} at the apartment door, she puts her hands on her hips and laughs, warm light from inside, a stove glowing behind."
+  },
+  {
+   "donem": "s",
+   "prompt": "One man alone: {ADAM} sits on a flattened cardboard box at the top of the snowy park slope and slides down slowly, laughing quietly to himself, soft snowfall. The lower third of the frame stays simple and uncluttered."
+  }
+ ]
+}

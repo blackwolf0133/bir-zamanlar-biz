@@ -1,0 +1,59 @@
+{
+ "id": "030",
+ "duzen": "piyano",
+ "title": "Annemle pazara gitmek",
+ "mevsim": "yaz",
+ "seed": 6930,
+ "baslik": [
+  "Annemle pazara giderdik,",
+  "filemiz dolu dönerdik..."
+ ],
+ "caption": "Pazarda annenin elini tutup gezdiğin günler... Pazarcıdan sana da meyve ikram edilir miydi? 🍑\n\nSeninle birlikte özleyecek arkadaşına gönder 🤍",
+ "hashtags": [
+  "#nostalji",
+  "#pazar",
+  "#annem",
+  "#çocukluk",
+  "#birzamanlarbiz"
+ ],
+ "characters": {
+  "KADIN": "a woman in her early thirties with long wavy dark brown hair, a mustard yellow knitted sweater and jeans",
+  "KIZ": "a cheerful six-year-old girl with two black braided pigtails wearing a yellow summer dress with small white dots and white sandals",
+  "ANNE": "a warm smiling mother in her thirties with dark hair in a loose bun, wearing a light blue summer dress, carrying a woven string shopping net bag",
+  "PAZARCI": "a jolly round-faced market seller in his fifties with a grey mustache and a white apron"
+ },
+ "scenes": [
+  {
+   "donem": "s",
+   "prompt": "Summer morning, one woman alone: {KADIN} pushes a cart in a bright modern supermarket, she picks up a plastic box of peaches and smells them with a nostalgic look."
+  },
+  {
+   "donem": "s",
+   "prompt": "Close-up of a ripe peach in her hand, soft morning light."
+  },
+  {
+   "donem": "g",
+   "prompt": "A sunny 1990s Turkish open-air neighborhood market with colorful fruit and vegetable stalls under striped awnings, two people: {ANNE} and {KIZ} walk hand in hand between the stalls, the girl looks around with excited eyes."
+  },
+  {
+   "donem": "g",
+   "prompt": "Two people: {PAZARCI} leans over his stall full of peaches and cherries and gives a big ripe peach to {KIZ}, she takes it with both hands and smiles shyly, bright sunlight."
+  },
+  {
+   "donem": "g",
+   "prompt": "Close-up, one girl: {KIZ} bites into the juicy peach, juice running on her chin, laughing, colorful market stalls blurred behind."
+  },
+  {
+   "donem": "g",
+   "prompt": "Two people: {ANNE} and {KIZ} walk home down a sunny neighborhood street, the girl proudly helps carry the full woven string net bag with tomatoes, peppers and watermelon, warm light."
+  },
+  {
+   "donem": "g",
+   "prompt": "A cozy 1990s Turkish kitchen at noon, two people: {ANNE} washes cherries in a colander and hangs a pair of cherries over the ear of {KIZ} like an earring, both laughing, sunlight through lace curtains."
+  },
+  {
+   "donem": "s",
+   "prompt": "One woman alone: {KADIN} in her small modern kitchen washes cherries and hangs a pair over her ear, smiling softly at her reflection in the window, warm morning light. The lower third of the frame stays simple and uncluttered."
+  }
+ ]
+}

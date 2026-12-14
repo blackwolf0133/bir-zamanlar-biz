@@ -1,0 +1,59 @@
+{
+ "id": "023",
+ "duzen": "baglama",
+ "title": "Bahçede salça kaynatmak",
+ "mevsim": "yaz",
+ "seed": 8223,
+ "baslik": [
+  "Bahçede kazan kaynardı,",
+  "ev domates kokardı..."
+ ],
+ "caption": "Salça kaynatılan o yaz günlerini hatırlıyor musun? Sen de taze ekmeği salçaya batırır mıydın? 🍅\n\nSeninle birlikte özleyecek arkadaşına gönder 🤍",
+ "hashtags": [
+  "#nostalji",
+  "#salça",
+  "#yazgünleri",
+  "#çocukluk",
+  "#birzamanlarbiz"
+ ],
+ "characters": {
+  "ADAM": "a tired man in his mid thirties with short messy dark brown hair, light stubble and a dark green hoodie",
+  "COCUK": "a cheerful six-year-old boy with short black hair wearing a faded red t-shirt, khaki shorts and plastic sandals",
+  "ANNE": "a warm smiling mother in her thirties with dark hair in a loose bun, wearing a light floral summer dress and a white apron, a cotton scarf on her hair",
+  "NINE": "a sweet chubby grandmother in her seventies with a white headscarf tied under the chin, a long floral skirt and a knitted vest"
+ },
+ "scenes": [
+  {
+   "donem": "s",
+   "prompt": "Late summer evening, one man alone: {ADAM} stands in a modern supermarket aisle holding a small glass jar of red tomato paste, looking at it with a quiet nostalgic smile, bright cold lights."
+  },
+  {
+   "donem": "s",
+   "prompt": "Close-up of the small glass jar of red tomato paste in his hand, a few fresh red tomatoes in a basket behind it, soft light."
+  },
+  {
+   "donem": "g",
+   "prompt": "A sunny 1990s Turkish house garden in late summer, two people: {NINE} and {COCUK} wash a big pile of ripe red tomatoes in a large metal basin, water splashing, grape vine overhead, warm golden light."
+  },
+  {
+   "donem": "g",
+   "prompt": "Two people: {ANNE} stirs thick red tomato paste in a huge copper cauldron over a small wood fire in the garden with a long wooden spoon, {COCUK} watches next to her with big curious eyes, steam rising, sunny afternoon."
+  },
+  {
+   "donem": "g",
+   "prompt": "Three people: {NINE}, {ANNE} and {COCUK} spread red tomato paste on large round metal trays to dry in the sun on a low garden wall, the boy helps with a small spoon, laughing, bright blue sky."
+  },
+  {
+   "donem": "g",
+   "prompt": "Close-up of {COCUK} dipping a piece of fresh bread into the red tomato paste on a tray and eating it with a big happy grin, red paste on his cheek, sunny garden behind."
+  },
+  {
+   "donem": "g",
+   "prompt": "Sunset in the garden, three people: {NINE}, {ANNE} and {COCUK} sit on a wooden bench, rows of filled glass jars on the table in front of them, the boy leans on his grandmother's shoulder, thin tulip-shaped tea glasses, warm orange light."
+  },
+  {
+   "donem": "s",
+   "prompt": "Night, one man alone: {ADAM} in his small modern kitchen spreads red tomato paste on a slice of fresh bread and takes a bite, eyes closed, a gentle smile, warm soft light. The lower third of the frame stays simple and uncluttered."
+  }
+ ]
+}

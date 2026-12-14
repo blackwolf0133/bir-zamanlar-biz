@@ -1,0 +1,59 @@
+{
+ "id": "026",
+ "duzen": "piyano",
+ "title": "Sokakta lastik atlamak",
+ "mevsim": "yaz",
+ "seed": 2526,
+ "baslik": [
+  "Sokakta lastik atlardık,",
+  "hava kararana kadar..."
+ ],
+ "caption": "Lastik atlarken \"dizde\" mi kalırdın, \"belde\" mi? Hâlâ kuralları hatırlıyor musun? 🤸‍♀️\n\nSeninle birlikte özleyecek arkadaşına gönder 🤍",
+ "hashtags": [
+  "#nostalji",
+  "#lastikatlama",
+  "#mahalle",
+  "#sokakoyunları",
+  "#birzamanlarbiz"
+ ],
+ "characters": {
+  "KADIN": "a woman in her early thirties with long wavy dark brown hair, a mustard yellow knitted sweater and jeans",
+  "KIZ": "a cheerful six-year-old girl with two black braided pigtails wearing a pink t-shirt, a white cotton skirt and white sandals",
+  "ARKADAS": "a cheerful six-year-old girl with a short black bob haircut wearing a yellow summer dress",
+  "ARKADAS2": "a cheerful six-year-old girl with a light brown ponytail wearing a light blue t-shirt and green shorts"
+ },
+ "scenes": [
+  {
+   "donem": "s",
+   "prompt": "Summer evening, one woman alone: {KADIN} walks home through a modern city street, she finds a long white elastic hair band on the pavement and holds it up with a nostalgic smile, warm sunset light."
+  },
+  {
+   "donem": "s",
+   "prompt": "Close-up of a long white elastic band stretched between her two hands, soft golden light."
+  },
+  {
+   "donem": "g",
+   "prompt": "A 1990s Turkish neighborhood street at golden afternoon, low apartment buildings with balconies, three girls: {ARKADAS} and {ARKADAS2} stand apart with a long white elastic band stretched around their ankles, {KIZ} jumps in the middle, laughing."
+  },
+  {
+   "donem": "g",
+   "prompt": "Three girls: {KIZ} jumps high over the elastic band now stretched at knee height between {ARKADAS} and {ARKADAS2}, her braids flying, sunny street, joyful."
+  },
+  {
+   "donem": "g",
+   "prompt": "Three girls: the elastic band is at waist height, {KIZ} lifts her leg high with a determined face, {ARKADAS} and {ARKADAS2} cheer and clap, warm sunset light, laundry lines on the balconies above."
+  },
+  {
+   "donem": "g",
+   "prompt": "Three girls: {KIZ}, {ARKADAS} and {ARKADAS2} fall on the ground laughing together with the elastic band tangled around their legs, golden evening light."
+  },
+  {
+   "donem": "g",
+   "prompt": "Dusk, three girls: {KIZ}, {ARKADAS} and {ARKADAS2} sit on the front steps of an old apartment building sharing a bottle of fizzy lemonade, tired and happy, street lamps turning on."
+  },
+  {
+   "donem": "s",
+   "prompt": "Sunset in a modern park, one woman alone: {KADIN} ties the white elastic band around a tree and jumps over it once lightly, laughing softly to herself, warm golden light. The lower third of the frame stays simple and uncluttered."
+  }
+ ]
+}
