@@ -1,0 +1,60 @@
+{
+ "id": "035",
+ "duzen": "baglama",
+ "title": "Otobüsle memlekete gitmek",
+ "mevsim": "yaz",
+ "seed": 2435,
+ "baslik": [
+  "Memlekete giden otobüste",
+  "yol bitmesin isterdik..."
+ ],
+ "caption": "Otobüste avucuna dökülen kolonyanın kokusu hâlâ burnunda mı? Sizin yol hangi memlekete çıkardı? 🚌\n\nSeninle birlikte özleyecek arkadaşına gönder 🤍",
+ "hashtags": [
+  "#nostalji",
+  "#memleket",
+  "#otobüsyolculuğu",
+  "#yaztatili",
+  "#birzamanlarbiz"
+ ],
+ "characters": {
+  "ADAM": "a tired man in his mid thirties with short messy dark brown hair, light stubble and a dark green hoodie",
+  "COCUK": "a cheerful six-year-old boy with short black hair wearing a white t-shirt with a red collar, beige shorts and sandals",
+  "ANNE": "a warm smiling mother in her thirties with dark hair in a loose bun, wearing a light lilac summer dress",
+  "MUAVIN": "a friendly young bus attendant in his twenties with short brown hair, a white short-sleeved shirt and a burgundy bow tie",
+  "NINE": "a sweet chubby grandmother in her seventies with a white headscarf tied under the chin, a long floral skirt and a knitted vest"
+ },
+ "scenes": [
+  {
+   "donem": "s",
+   "prompt": "Summer dusk, one man alone: {ADAM} sits at the window of a modern train with his laptop bag on his lap, looking out at passing golden fields, tired nostalgic face."
+  },
+  {
+   "donem": "s",
+   "prompt": "Close-up of the cupped hands of {ADAM} with a few clear drops of lemon cologne shining on his palms, soft golden window light."
+  },
+  {
+   "donem": "g",
+   "prompt": "A busy sunny 1990s Turkish bus station, two people: {ANNE} carries an old brown suitcase and holds the hand of {COCUK}, who points excitedly at a big white and red intercity bus without any lettering, summer morning."
+  },
+  {
+   "donem": "g",
+   "prompt": "Inside a 1990s intercity bus with patterned fabric seats and small curtains, two people: {MUAVIN} pours lemon cologne from a plain glass bottle into the small cupped hands of {COCUK}, the boy wrinkles his nose and laughs, sunlight through the window."
+  },
+  {
+   "donem": "g",
+   "prompt": "Two people: {ANNE} opens a cloth bundle on her lap with homemade pastries, boiled eggs and tomatoes, {COCUK} takes a pastry with a happy face, bus seats, yellow wheat fields passing outside the window."
+  },
+  {
+   "donem": "g",
+   "prompt": "One boy alone: {COCUK} presses his nose and both palms against the bus window, watching mountains and sunflower fields pass by in golden sunset light, dreamy happy smile."
+  },
+  {
+   "donem": "g",
+   "prompt": "A village road in warm early morning light, the white and red bus stands behind them, two people: {COCUK} runs into the wide open arms of {NINE}, both laughing with joy, a stone house and poplar trees in the distance."
+  },
+  {
+   "donem": "s",
+   "prompt": "Golden early morning, one man alone: {ADAM} stands with a small travel bag on a quiet village road lined with poplar trees, he smells the lemon cologne on his palms with his eyes closed and smiles softly. The lower third of the frame stays simple and uncluttered."
+  }
+ ]
+}

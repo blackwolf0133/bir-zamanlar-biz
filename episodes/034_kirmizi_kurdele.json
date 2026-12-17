@@ -1,0 +1,59 @@
+{
+ "id": "034",
+ "duzen": "piyano",
+ "title": "Okumayı sökünce kırmızı kurdele",
+ "mevsim": "kis",
+ "seed": 1334,
+ "baslik": [
+  "Okumayı sökünce",
+  "kırmızı kurdele takardık..."
+ ],
+ "caption": "Kırmızı kurdeleni taktıkları günü hatırlıyor musun? Sınıfta kaçıncı sökmüştün okumayı? 🎀\n\nSeninle birlikte özleyecek arkadaşına gönder 🤍",
+ "hashtags": [
+  "#nostalji",
+  "#kırmızıkurdele",
+  "#ilkokul",
+  "#öğretmenim",
+  "#birzamanlarbiz"
+ ],
+ "characters": {
+  "KADIN": "a woman in her early thirties with long wavy dark brown hair, a mustard yellow knitted sweater and jeans",
+  "KIZ": "a cheerful six-year-old girl with two black braided pigtails wearing a black school pinafore with a white lace collar and white knee socks",
+  "OGRETMEN": "a kind female teacher in her forties with short wavy auburn hair, thin round glasses, a beige blouse and a long brown skirt",
+  "DEDE": "a cheerful thin grandfather in his seventies with a white mustache, a flat cap and a grey wool vest"
+ },
+ "scenes": [
+  {
+   "donem": "s",
+   "prompt": "Winter evening, one woman alone: {KADIN} sits by the bookshelf in her modern apartment with an old thin children's book on her lap, a small red satin ribbon lies between its pages, surprised nostalgic smile."
+  },
+  {
+   "donem": "s",
+   "prompt": "Close-up of a small red satin ribbon bow with a safety pin resting in the open palm of {KADIN}, soft warm lamp light."
+  },
+  {
+   "donem": "g",
+   "prompt": "A 1990s Turkish primary school classroom in winter with old wooden desks and a cast-iron stove, two people: {KIZ} sits at her desk and follows a line in an open picture book with her finger, concentrating, {OGRETMEN} leans beside her and listens, snow outside the window."
+  },
+  {
+   "donem": "g",
+   "prompt": "Close-up, two people: {OGRETMEN} pins a small red satin ribbon bow on the chest of {KIZ}, the girl looks down at it with shining eyes and a proud smile, warm classroom light."
+  },
+  {
+   "donem": "g",
+   "prompt": "One girl alone: {KIZ} skips home along a snowy 1990s neighborhood street with low apartment buildings, her open coat showing the red ribbon bow on her chest, a school bag on her back, rosy cheeks, huge smile."
+  },
+  {
+   "donem": "g",
+   "prompt": "A cozy 1990s Turkish living room with a kilim and a glowing black cast-iron wood stove, two people: {KIZ} points proudly at the red ribbon bow on her chest, {DEDE} on the floral sofa opens his arms wide with joy."
+  },
+  {
+   "donem": "g",
+   "prompt": "Two people: {KIZ} sits on the sofa close to {DEDE} and reads a picture book aloud to him, {DEDE} listens with his eyes closed and a moved smile, a thin tulip-shaped tea glass on the side table, warm lamp light."
+  },
+  {
+   "donem": "s",
+   "prompt": "Night, one woman alone: {KADIN} pins the small red ribbon bow onto her mustard yellow sweater, touches it with her fingertips and smiles softly, warm lamp light, a plain dark window behind her. The lower third of the frame stays simple and uncluttered."
+  }
+ ]
+}

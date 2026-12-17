@@ -1,0 +1,59 @@
+{
+ "id": "036",
+ "duzen": "gitar",
+ "title": "Komşuya tabak götürmek",
+ "mevsim": "kis",
+ "seed": 3536,
+ "baslik": [
+  "Komşunun tabağı",
+  "hiç boş gönderilmezdi..."
+ ],
+ "caption": "Annen \"Bunu komşuya götür\" deyince kapı kapı dolaşır mıydın? Tabak neyle geri dönerdi? 🍽️\n\nSeninle birlikte özleyecek arkadaşına gönder 🤍",
+ "hashtags": [
+  "#nostalji",
+  "#komşuluk",
+  "#apartman",
+  "#çocukluk",
+  "#birzamanlarbiz"
+ ],
+ "characters": {
+  "KADIN": "a woman in her early thirties with long wavy dark brown hair, a mustard yellow knitted sweater and jeans",
+  "KIZ": "a cheerful six-year-old girl with two black braided pigtails wearing a lilac knitted sweater, a dark grey wool skirt and white tights",
+  "ANNE": "a warm smiling mother in her thirties with dark hair in a loose bun, wearing a beige knitted cardigan and a floral apron",
+  "KOMSU": "a sweet elderly neighbor lady in her sixties with short curly grey hair, a navy blue knitted cardigan and a pearl necklace"
+ },
+ "scenes": [
+  {
+   "donem": "s",
+   "prompt": "Winter evening, one woman alone: {KADIN} stands in the quiet hallway of a modern apartment building with her keys in her hand, looking at the closed door across from hers, thoughtful nostalgic face, cold white light."
+  },
+  {
+   "donem": "s",
+   "prompt": "Close-up of an old white porcelain plate with a thin blue flower rim in the hands of {KADIN}, taken from a kitchen cupboard, soft warm light."
+  },
+  {
+   "donem": "g",
+   "prompt": "A cozy 1990s Turkish kitchen on a winter afternoon, two people: {ANNE} puts slices of warm homemade cake on a white porcelain plate with a thin blue flower rim, {KIZ} stands on tiptoes at the counter and smells it, steam, a tea kettle on the stove, lace curtains."
+  },
+  {
+   "donem": "g",
+   "prompt": "The stairwell of an old 1990s apartment building, one girl alone: {KIZ} climbs the stairs very carefully holding the plate of cake covered with a white cloth napkin with both hands, tongue out in concentration, warm light from the landing window."
+  },
+  {
+   "donem": "g",
+   "prompt": "Two people: {KOMSU} opens her apartment door and bends down with a delighted smile, {KIZ} proudly holds out the plate of cake to her, warm light from inside the home, knitted slippers on the doormat."
+  },
+  {
+   "donem": "g",
+   "prompt": "A cozy 1990s living room with a lace-covered table and a black cast-iron wood stove, two people: {KOMSU} fills the empty white porcelain plate with red apples and walnuts, {KIZ} waits beside her with a happy curious face, snow on the window."
+  },
+  {
+   "donem": "g",
+   "prompt": "Two people: {KIZ} comes back through the door of her home holding the plate full of red apples and walnuts, {ANNE} kneels and laughs warmly with her hands on her cheeks, warm hallway light, coats on a wooden hanger."
+  },
+  {
+   "donem": "s",
+   "prompt": "Evening, one woman alone: {KADIN} stands in the hallway of her modern apartment building in front of a neighbor's closed door, holding the white porcelain plate with slices of homemade cake, about to knock, a warm hopeful smile, soft warm light. The lower third of the frame stays simple and uncluttered."
+  }
+ ]
+}

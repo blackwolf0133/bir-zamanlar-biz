@@ -1,0 +1,59 @@
+{
+ "id": "031",
+ "duzen": "gitar",
+ "title": "Elektrikler kesilince",
+ "mevsim": "kis",
+ "seed": 7031,
+ "baslik": [
+  "Elektrikler kesilince",
+  "duvarda gölgeler oynardı..."
+ ],
+ "caption": "Elektrikler kesilince siz ne yapardınız? Duvarda en güzel hangi hayvanı yapardın? 🕯️\n\nSeninle birlikte özleyecek arkadaşına gönder 🤍",
+ "hashtags": [
+  "#nostalji",
+  "#elektrikkesintisi",
+  "#gölgeoyunu",
+  "#çocukluk",
+  "#birzamanlarbiz"
+ ],
+ "characters": {
+  "ADAM": "a tired man in his mid thirties with short messy dark brown hair, light stubble and a dark green hoodie",
+  "COCUK": "a cheerful six-year-old boy with short black hair wearing a dark green knitted sweater with a white stripe and brown corduroy trousers",
+  "BABA": "a kind father in his late thirties with a thick black mustache and short black hair, wearing a grey knitted vest over a white shirt",
+  "ANNE": "a warm smiling mother in her thirties with dark hair in a loose bun, wearing a burgundy knitted cardigan"
+ },
+ "scenes": [
+  {
+   "donem": "s",
+   "prompt": "Winter night, one man alone: {ADAM} sits on the sofa of his small modern apartment in sudden darkness during a power cut, only the bluish light of his phone on his tired face, dark windows behind him."
+  },
+  {
+   "donem": "s",
+   "prompt": "Close-up of the hand of {ADAM} lighting a single white candle in a small glass holder on a dark table, warm golden glow."
+  },
+  {
+   "donem": "g",
+   "prompt": "Winter evening in a dark 1990s Turkish living room during a power cut, two people: {ANNE} places a lit oil lamp with a glass chimney on a coffee table with a lace doily, {COCUK} watches with big excited eyes, the old bulky tube television is off, snow on the window."
+  },
+  {
+   "donem": "g",
+   "prompt": "Two people: {BABA} sits on a kilim and holds his two hands together in front of the oil lamp, a clear bird-shaped shadow on the plain wall, {COCUK} sits next to him and points at the shadow in amazement, warm golden light."
+  },
+  {
+   "donem": "g",
+   "prompt": "Two people: {COCUK} holds up his own small hands in the lamp light and makes a rabbit-shaped shadow on the plain wall, laughing proudly, {BABA} claps beside him, dark cozy room."
+  },
+  {
+   "donem": "g",
+   "prompt": "Three people: {BABA}, {ANNE} and {COCUK} sit close together under one thick wool blanket on a floral sofa, the boy in the middle laughing, an oil lamp and thin tulip-shaped tea glasses on the table, a black cast-iron wood stove glowing orange."
+  },
+  {
+   "donem": "g",
+   "prompt": "The ceiling lamp is bright again in the 1990s living room, two people: {COCUK} leans toward the oil lamp on the table with a playful smile, asking to keep it burning, {ANNE} laughs and strokes his hair, cozy evening."
+  },
+  {
+   "donem": "s",
+   "prompt": "Night, one man alone: {ADAM} sits on the floor of his modern living room beside a single candle, holding his two hands together to make a bird-shaped shadow on the plain wall, a gentle smile, warm golden light. The lower third of the frame stays simple and uncluttered."
+  }
+ ]
+}

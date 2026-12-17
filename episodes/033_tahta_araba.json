@@ -1,0 +1,59 @@
+{
+ "id": "033",
+ "duzen": "org",
+ "title": "Tahtadan araba yapmak",
+ "mevsim": "yaz",
+ "seed": 9233,
+ "baslik": [
+  "Tahtadan arabamız vardı,",
+  "yokuşun kralı bizdik..."
+ ],
+ "caption": "Bilyeli tahta arabayla yokuş aşağı kaydın mı? Direksiyonda kim olurdu? 🛞\n\nSeninle birlikte özleyecek arkadaşına gönder 🤍",
+ "hashtags": [
+  "#nostalji",
+  "#tahtaaraba",
+  "#sokakoyunları",
+  "#mahalle",
+  "#birzamanlarbiz"
+ ],
+ "characters": {
+  "ADAM": "a tired man in his mid thirties with short messy dark brown hair, light stubble and a dark green hoodie",
+  "COCUK": "a cheerful six-year-old boy with short black hair wearing a sky blue t-shirt, brown shorts and worn canvas sneakers",
+  "ARKADAS": "a cheerful six-year-old boy with curly brown hair wearing a yellow sleeveless shirt and navy shorts",
+  "DEDE": "a cheerful thin grandfather in his seventies with a white mustache, a flat cap and a grey wool vest"
+ },
+ "scenes": [
+  {
+   "donem": "s",
+   "prompt": "Summer evening, one man alone: {ADAM} carries a bag of groceries up a steep modern city street, he stops next to an old wooden plank leaning on a wall and looks at it with a nostalgic smile, golden light."
+  },
+  {
+   "donem": "s",
+   "prompt": "Close-up of the hand of {ADAM} holding one small shiny steel ball bearing wheel, the wheel catching the warm golden evening light."
+  },
+  {
+   "donem": "g",
+   "prompt": "A sunny courtyard of a 1990s Turkish apartment building, two people: {DEDE} hammers a nail into a simple low wooden cart made of planks, {COCUK} kneels beside him and holds the plank steady, small steel wheels and tools on the ground."
+  },
+  {
+   "donem": "g",
+   "prompt": "Two boys: {COCUK} and {ARKADAS} pull their homemade wooden plank cart with a rope up a steep 1990s neighborhood street with low apartment buildings and laundry on the balconies, excited faces, bright summer day."
+  },
+  {
+   "donem": "g",
+   "prompt": "Two boys: {COCUK} sits in front holding the rope and {ARKADAS} sits behind hugging his waist, they roll down the empty sloping street on the low homemade wooden cart, hair flying, mouths open with joy, sunny afternoon."
+  },
+  {
+   "donem": "g",
+   "prompt": "Two boys: {COCUK} and {ARKADAS} sit on the soft grass at the bottom of the slope next to the tipped-over wooden cart, dusty and unharmed, laughing hard together, golden light."
+  },
+  {
+   "donem": "g",
+   "prompt": "Sunset, two people: {DEDE} pulls the wooden cart by its rope along the neighborhood street while {COCUK} rides on it like a king with his chin up and a huge grin, long shadows, warm orange sky."
+  },
+  {
+   "donem": "s",
+   "prompt": "Evening, one man alone: {ADAM} sits on the front steps of his building and gently rolls a small handmade wooden toy cart back and forth with one hand, a soft smile, warm golden light. The lower third of the frame stays simple and uncluttered."
+  }
+ ]
+}
